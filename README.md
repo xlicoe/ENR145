@@ -12,11 +12,11 @@ Submit your assignments to moodle: [link](https://coewinmoodle.coe.edu/moodle/co
 
 ## Useful links
 
-### +) Numerical Methods_
+### + Numerical Methods_
 
 + Hamming codes: https://www.youtube.com/watch?v=X8jsijhllIA 
 
-### +) Codes, Visuals, and Algos_
+### + Codes, Visuals, and Algos_
 
 
 + Stanford Code in Place: https://codeinplace.stanford.edu/public/studenthome#welcome
@@ -25,7 +25,7 @@ Submit your assignments to moodle: [link](https://coewinmoodle.coe.edu/moodle/co
 
 + Klotski State Space Tutorial: https://xlicoe.github.io/klotski-state-space-tutorial/
 
-### +) COMSOL Multiphysics_
+### + COMSOL Multiphysics_
 
 + What is Multiphysics? https://www.comsol.com/multiphysics
   
