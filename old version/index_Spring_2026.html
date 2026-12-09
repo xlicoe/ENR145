@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENR 145 Computational Methods</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configure Tailwind for Coe College Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coe: {
+                            crimson: '#862633', // Official-ish Coe Crimson
+                            gold: '#C5B783',    // Official-ish Coe Gold
+                            dark: '#1a1a1a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* USE SYSTEM FONTS */
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Style for the details marker */
+        summary {
+            cursor: pointer;
+            display: flex; 
+            justify-content: flex-start; 
+            align-items: center; 
+            list-style-type: none; 
+            font-size: 1.25rem; 
+            font-weight: 600; 
+            padding: 1.5rem; 
+            color: #1f2937; 
+        }
+        
+        summary:hover {
+            background-color: #f9fafb; 
+        }
+        
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        
+        details > summary::before {
+            content: '›'; 
+            margin-right: 0.75rem; 
+            font-size: 1.2em; 
+            transition: transform 0.2s;
+            display: inline-block;
+            font-weight: bold; 
+            color: #862633; /* Coe Crimson */
+        }
+        
+        details[open] > summary::before {
+            transform: rotate(90deg);
+        }
+
+        /* Custom link hover effect */
+        a.slide-link:hover {
+            color: #862633; /* Coe Crimson */
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+        
+        <!-- Header Section -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden mb-6 border-t-4 border-coe-crimson">
+            <div class="p-6">
+                <div class="flex items-center space-x-4 mb-4">
+                    <img class="h-16 w-16" src="webdev/Coe_logo.jpeg" alt="Coe College Logo">
+                    <div>
+                        <h1 class="text-3xl font-bold text-gray-900">ENR 145: Computational Methods for Physicists and Engineers</h1>
+                        <p class="text-lg text-slate-900">Department of Engieering Physics, Coe College | Cedar Rapids, Iowa</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-wrap gap-4 justify-center sm:justify-start">
+                    <a href="slides/ENR145_2026Spring.pdf" 
+                       class="inline-block bg-coe-crimson text-white font-semibold px-6 py-3 rounded-lg hover:bg-red-900 transition-colors shadow-sm flex items-center gap-2"
+                       target="_blank">
+                       <i class="fa-solid fa-file-pdf"></i> Download Syllabus
+                    </a>
+                    
+                    <a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73749" 
+                       class="inline-block bg-slate-700 text-white font-semibold px-6 py-3 rounded-lg hover:bg-slate-900 transition-colors shadow-sm flex items-center gap-2">
+                       <i class="fa-solid fa-upload"></i> Upload to Moodle
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+            <!-- Left Column: Main Content -->
+            <div class="lg:col-span-2 space-y-6">
+
+                <!-- Course Description -->
+                <details class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <summary>Course Description</summary>
+                    <div class="p-6 pt-0 space-y-4 text-gray-700 leading-relaxed border-t border-gray-100 mt-2">
+                        <p>
+                            In modern physics and engineering, computation is essential for planning, modeling, visualization, and analysis. It provides viable means—sometimes the only viable means—to make sense of what is going on.
+                        </p>
+                        <p>
+                            In this course, we will visit some parts of the 'grand computational world.' By the end of the semester, you will dig deep and build projects using the same tools that professionals use. We are not just learning syntax; we are learning how to solve problems.
+                        </p>
+                        <div class="bg-gray-50 p-4 rounded-lg border-l-4 border-coe-gold">
+                            <p class="font-bold text-gray-800 mb-2">Modules Covered:</p>
+                            <ul class="list-disc list-inside space-y-1 ml-2">
+                                <li><span class="font-semibold text-coe-crimson">Python:</span> General intro to coding, data analysis, visualization, and algos.</li>
+                                <li><span class="font-semibold text-coe-crimson">COMSOL:</span> Application of ODE/PDEs, FEA, and CFD.</li>
+                                <li><span class="font-semibold text-coe-crimson">MD Simulations:</span> A dive into Molecular Dynamics.</li>
+                                <li><span class="font-semibold text-coe-crimson">Final Project:</span> A multi-week project to showcase your new skills.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-800 mb-2">Digital Survival Skills:</p>
+                            <ul class="list-disc list-inside space-y-1 ml-2 text-sm">
+                                <li>IDE setup to make you code like a pro.</li>
+                                <li>Prompt and vibe coding with generative AI.</li>
+                                <li>Speed up your office work, paperwork, or even your homework with AI assistants.</li>
+                                <li>GitHub page set-up, since everything needs a GitHub page now.</li>
+                                <li>Spreadsheet, slide decks, and how to design graphs and illustrations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Module 0 -->
+                <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 0: Numerical Methods (1 week)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+                            
+                            <!-- Modified Week 1 Layout for Multiple Rows -->
+                            <div class="flex flex-col sm:flex-row sm:items-start space-y-1 sm:space-y-0 sm:space-x-4">
+                                <!-- Label stays at the top-left -->
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0 pt-0.5">Week 1:</span>
+                                
+                                <!-- Right side container: Flex Column to stack rows -->
+                                <div class="flex flex-col space-y-2">
+                                    
+                                    <!-- Row 1 -->
+                                    <div class="flex flex-wrap gap-4">
+                                        <a href="slides/ENR145_EP1v2.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #1</a>
+                                        <a href="Prelabs/ENR145_Prelabs_01.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Prelab #1</a>
+                                        <a href="Prelabs/ENR145_Prelabs_01.5.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Prelab #1.5</a>
+                                        <a href="assignments/ENR145_Assignment_01.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #1</a>
+                                    </div>
+
+                                    <!-- Row 2: Aligned directly below Row 1 -->
+                                    <div class="flex space-x-3 text-gray-400">
+                                        <a href="slides/ENR145_EP2v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #2</a>
+                                        <a href="Prelabs/ENR145_Prelabs_02.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Prelab #2</a>
+                                        <a href="Prelabs/ENR145_Prelabs_03.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Prelab #3</a>
+                                        <a href="assignments/ENR145_Assignment_02.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #2</a>
+                              
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Toolbox:</span>
+                                 <a href="slides/ENR145_GitHubv2.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>GitHub Page</a>
+                                 <a href="slides/GitHub_101.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-word mr-1"></i>GitHub 101</a>
+                                 <a href="assignments/ENR145_Assignment_03.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #3</a>
+                            </div>
+
+
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Old quizzes:</span>
+                                 <a href="assignments/Hamming_coding_w3.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"></i>Week 3</a>
+                                 <a href="assignments/Hamming_coding_w4.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"></i>Week 4</a>
+                                 <a href="assignments/Python_coding_w5.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"></i>Week 5</a>
+                                 <a href="assignments/ENR145_week6_quiz.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"></i>Week 6</a>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </details>
+                
+                <!-- Module 1 -->
+               <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 1: Codes, Visuals, and Algos (4 weeks)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+                            
+                            <!-- Fixed Instruction Tip Alignment -->
+                            <div class="flex flex-col sm:flex-row sm:items-start space-y-1 sm:space-y-0 sm:space-x-4 mb-4">
+                                <!-- This empty div must match the width of the Week labels (w-24) -->
+                                <div class="w-24 flex-shrink-0"></div> 
+                                <div class="flex flex-col">
+                                    <span class="font-bold text-slate-700 text-medium mb-1.5">
+                                        To access <i class="fa-regular fa-file-code mx-0.5"></i> files, right click and "Save link as" to download.
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Week 2 -->
+                            <div class="flex flex-col sm:flex-row sm:items-start space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0 pt-0.5">Week 2:</span>
+                                <a href="Prelabs/Google_sheets_ref.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-word mr-1"></i>Google Sheets helper file</a>
+                            </div>
+                            
+                            <!-- Week 3 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 3:</span>
+                                <div class="flex flex-col space-y-2">
+                                    <a href="slides/ENR145_EP3v2.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #3</a>
+                                    <a href="Prelabs/hamming_python_101_class.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Hamming python 101(right click and "save link as" to download)</a>
+                                    <a href="assignments/ENR145_Assignment_04.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #4</a>
+                                </div>                    
+                            </div>
+
+                            <!-- Week 4 -->
+                            <div class="flex flex-col sm:flex-row sm:items-start space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0 pt-0.5">Week 4:</span>
+                                <div class="flex flex-col space-y-2">
+                                    <div class="flex flex-wrap gap-4">
+                                       <a href="slides/ENR145_EP4v2.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #4</a>
+                                       <a href="Prelabs/traffic_control_201b_class.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Traffic control 201</a> 
+                                    </div>
+                                    <div class="flex flex-wrap gap-4">
+                                       <a href="slides/ENR145_EP5v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #5</a>
+                                       <a href="Prelabs/traffic_control_202_class.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Traffic control 202</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Week 5 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                             <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 5:</span>
+
+
+                                <!-- Right side container: Flex Column to stack rows -->
+                                 <div class="flex flex-col space-y-2">
+                                    
+                                    <!-- Row 1 -->
+                                    <div class="flex flex-wrap gap-4">
+                                     <a href="assignments/ENR145_Assignment_05.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #5</a>
+                                     <a href="Prelabs/Examples_of_coding_quests_hamming_python_week_5.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Example of coding quests</a>
+                                    </div>
+
+                                    <!-- Row 2: Aligned directly below Row 1 -->
+                                    <div class="flex space-x-3 text-gray-400">
+                                     <a href="slides/ENR145_EP6v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #6</a>
+                                     <a href="Prelabs/Hamming_numpy_test_updated.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Hamming numpy in-class (updated)</a>
+                                     <a href="Prelabs/More_numpy_stuff_class.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>More numpy stuff</a>
+                                    </div>
+
+                                 </div>   
+             
+                            </div>
+
+
+                            <!-- Week 6 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 6:</span>
+                                <div class="flex space-x-3 text-gray-400">
+                        
+                                    <a href="slides/ENR145_EP7v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #7</a>
+                                    <a href="Prelabs/Python_coding_training.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>More Python coding training</a>
+                                </div>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Module 2 -->
+                <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 2: Multiphysics Simulation (3 weeks)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+
+                            <!-- Week 7 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 7:</span>
+                                <div class="flex space-x-3 text-gray-400">
+                                    <a href="slides/ENR145_EP8v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #8</a>
+                                    <a href="assignments/ENR145_Assignment_06.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #6</a>
+                                </div>
+                            </div>
+                            <!-- Week 8 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 8:</span>
+                                <div class="flex space-x-3 text-gray-400">
+                                    <a href="slides/ENR145_EP9v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #9</a>
+                                    <a href="slides/ENR145_EP10v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #10</a>
+                                    <a href="Prelabs/curve_fitting_speedrun.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Curve fitting speedrun</a>
+                                    <a href="assignments/ENR145_Assignment_07.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #7</a>
+                                </div>
+                            </div>
+                            <!-- Week 9 -->
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 9:</span>
+                                <div class="flex space-x-3 text-gray-400">
+                                    <a href="slides/ENR145_EP11v1.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Slides #11</a>
+                                    <a href="assignments/ENR145_Assignment_08.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #8</a>
+                                    <a href="assignments/ENR145_Assignment_09.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #9</a>
+                                    <a href="assignments/ENR145_Assignment_10.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-solid fa-pen-to-square mr-1"></i>Assignment #10</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Module 3 -->
+                <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 3: Cluster-based MD Simulation (2 weeks)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 10-11:</span>
+                                <a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73759" class="text-coe-crimson hover:underline flex items-center" target="_blank">
+                                    Prof. Ugur Akgun's Moodle Contents <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Module 4 -->
+                <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 4: Digital Toolbox (1 week)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 12:</span>
+                                <div class="flex space-x-3 text-gray-400">
+                                       <a href="slides/Visual_in_python.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Visual in python</a>
+                                       <a href="slides/learning_Code_Hamming.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Example plot code</a>
+                                       <a href="slides/Heat_map_code_for_class.ipynb" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-code mr-1"></i>Example heatmap</a>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- Final Project -->
+               <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Module 5: Final Project (Weeks 13-15)</summary>
+                    <div class="p-6 pt-0 border-t border-gray-100 mt-2">
+                        <div class="space-y-3 mt-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 13:</span>
+                                <span class="text-coe-crimson font-medium">[Proposal Due]</span>
+                                 <a href="slides/ENR145_final_project_proposal_temp.pdf" class="text-coe-crimson hover:text-red-900 hover:underline font-medium" target="_blank"><i class="fa-regular fa-file-powerpoint mr-1"></i>Proposal template</a>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 14:</span>
+                                <span class="text-gray-600">[Tech Demo]</span>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-center space-y-1 sm:space-y-0 sm:space-x-4">
+                                <span class="font-bold text-gray-800 w-24 flex-shrink-0">Week 15:</span>
+                                <span class="text-green-700 font-bold">[Final Presentation]</span>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+                
+                <!-- Grading Philosophy -->
+                <details id="grading" class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <summary>Course Philosophy</summary>
+                    <div class="p-6 pt-0 space-y-6 border-t border-gray-100 mt-2">
+                        <div class="mt-4">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">Grading: The Learning Loop</h3>
+                            <p class="text-gray-700 text-sm leading-relaxed">
+                                This course uses a mastery-based "learning loop." There is no partial credit. Assignments are evaluated as:
+                                <br>
+                                <span class="inline-flex mt-2 gap-2">
+                                    <span class="font-bold bg-green-100 text-green-800 px-3 py-1 rounded text-xs border border-green-200">Exemplary</span>
+                                    <span class="font-bold bg-blue-100 text-blue-800 px-3 py-1 rounded text-xs border border-blue-200">Success</span>
+                                    <span class="font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded text-xs border border-amber-200">Retry</span>
+                                </span>
+                                <br><br>
+                                The goal is to try, make mistakes, reflect, revise, and try again—without penalty for mistakes, as long as you demonstrate growth.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">Tokens</h3>
+                            <p class="text-gray-700 text-sm">
+                                You will start with <span class="font-bold text-indigo-700">5 tokens</span>. One token can be spent to extend the deadline by 36 hours or to retry an assignment a second time (a third submission).
+                                Ten tokens can be used to waive one assignment while still getting an "S" mark.
+                            </p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg border-l-4 border-gray-400">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">AI Policy: "Roller Skates, Not Crutches"</h3>
+                            <p class="text-gray-700 text-sm italic">
+                                AI tools (like ChatGPT or Copilot) are permitted as long as they support your learning and do not replace your independent thought. All AI-generated content (code or text) must be clearly cited and labeled.
+                            </p>
+                        </div>
+                    </div>
+                </details>
+                
+                <!-- Instructor Info (Kept in main column as per request structure, but styled better) -->
+                <details id="instructor" class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <summary>About me</summary>
+                    <div class="p-6 pt-0 space-y-2">
+                        <h3 class="text-xl font-semibold mb-2">Xiang Li</h3>
+                        <p class="text-gray-600"><strong>Email:</strong> <a href="mailto:xili@coe.edu" class="text-sky-800 hover:underline">xili@coe.edu</a></p>
+                        <p class="text-gray-600"><strong>Office:</strong> Peterson Hall 141 </p>
+                        <p class="text-gray-600"><strong>Office Hours:</strong> Monday and Wednesday 9:30am-12:00pm, Monday and Tuesday 1:00pm-3:00pm</p>
+                    
+                         <p class="text-gray-600 mt-2">
+                          <strong>Schedule a Meeting:</strong> 
+                          <span class="font-bold bg-blue-100 text-blue-800 px-3 py-1 rounded text-xs border border-blue-200">
+                             <a href="https://calendar.app.google/nCTnYKLDLuLEDQzi9" target="_blank" class="text-sky-800 hover:underline">Book a Time Slot</a>
+                          </span>
+                    </p>
+                    </div>
+                </details>
+
+                 <!-- Class Details -->
+                 <details class="bg-white rounded-xl shadow-md overflow-hidden" open>
+                    <summary>Class Details</summary>
+                    <div class="p-6 pt-0 space-y-4 border-t border-gray-100 mt-2">
+                         <div class="mt-4">
+                             <p class="text-gray-700 font-bold mb-2">Lecture Sections:</p>
+                             <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                 <li><span class="font-medium bg-gray-100 px-2 rounded">ENR 145 01:</span> MW 3:00 PM - 4:20 PM</li>
+                                 <li><span class="font-medium bg-gray-100 px-2 rounded">ENR 145 02:</span> TR 11:00 AM - 12:20 PM</li>
+                             </ul>
+                         </div>
+                    </div>
+                </details>
+
+            </div>      
+
+           <!-- Right Column: Sidebar -->
+            <div class="lg:col-span-1 space-y-6">
+
+                <!-- Useful Links -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden sticky top-6">
+                    <div class="bg-[#1a1a1a] p-4">
+                        <h3 class="text-white font-bold text-lg"><i class="fa-solid fa-link mr-2"></i>Useful Links</h3>
+                    </div>
+                    <div class="p-6">
+                        
+                        <!-- Section: General Resources -->
+                        <div class="mb-6">
+                            <h4 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 pl-1">General Resources</h4>
+                            <ul class="space-y-3">
+                                <li>
+                                    <a href="https://github.com/xlicoe/ENR145/" class="flex items-center group text-gray-700 hover:text-black">
+                                        <i class="fa-brands fa-github text-xl w-6 text-center text-gray-400 group-hover:text-black transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">GitHub Repository</span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="https://gemini.google/students/" class="flex items-center group text-gray-700 hover:text-blue-600">
+                                        <i class="fa-solid fa-wand-magic-sparkles text-xl w-6 text-center text-gray-400 group-hover:text-blue-600 transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Gemini Pro for Students</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="border-t border-gray-100 my-4"></div>
+
+                        <!-- Section: Module Tools -->
+                        <div>
+                            <h4 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 pl-1">Module 0</h4>
+                            <ul class="space-y-3">
+
+                                <li>
+                                    <a href="https://codeinplace.stanford.edu/public/studenthome#welcome" class="flex items-center group text-gray-700 hover:text-coe-crimson">
+                                        <i class="fa-solid fa-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Stanford Code in Place</span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="https://xlicoe.github.io/Base_Systems_Abacus/" class="flex items-center group text-gray-700 hover:text-coe-crimson">
+                                        <i class="fa-solid fa-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Base Systems Interactive Abacus</span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="https://www.youtube.com/watch?v=X8jsijhllIA" class="flex items-center group text-gray-700 hover:text-purple-600">
+                                         <i class="fa-brands fa-youtube text-xl w-6 text-center text-gray-400 group-hover:text-red-600 transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Hamming codes (3Blue1Brown)</span>
+                                    </a>
+                                </li>
+                                
+                                
+                                
+                                <li>
+                                    <a href="https://xlicoe.github.io/16x16_pixel_art_gen/" class="flex items-center group text-gray-700 hover:text-purple-600">
+                                        <i class="fa-solid fa-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">16x16 Sprite Gen</span>
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="border-t border-gray-100 my-4"></div>
+
+                        <!-- Section: Module Tools -->
+                        <div>
+                            <h4 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 pl-1">Module 1</h4>
+                            <ul class="space-y-3">
+
+                                <li>
+                                    <a href="https://xlicoe.github.io/klotski-state-space-tutorial/" class="flex items-center group text-gray-700 hover:text-orange-600">
+                                        <i class="fa-solid fa-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Klotski Tutorial</span>
+                                    </a>
+
+
+                                     <a href="slides/math_linear_algebra.ipynb" class="flex items-center group text-gray-700 hover:text-orange-600">
+                                        <i class="fa-regular fa-file-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Linear Algebra</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                         <!-- Divider -->
+                        <div class="border-t border-gray-100 my-4"></div>
+
+                        <!-- Section: Module Tools -->
+                        <div>
+                            <h4 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 pl-1">Module 2</h4>
+                            <ul class="space-y-3">
+
+                                <li>
+                                    <a href="https://www.comsol.com/multiphysics" class="flex items-center group text-gray-700 hover:text-orange-600">
+                                        <i class="fa-solid fa-code text-xl w-6 text-center text-gray-400 group-hover:text-coe-crimson transition-colors"></i>
+                                        <span class="ml-2 font-medium text-sm">Multiphysics Cyclopedia</span>
+                                    </a>
+
+
+
+                                
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+        </div> <!-- End Grid -->
+    
+    </main>
+
+    <footer class="text-center text-gray-400 py-8 text-sm">
+        <p>&copy; 2026 Coe College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
