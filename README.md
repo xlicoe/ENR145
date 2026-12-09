@@ -1,8 +1,10 @@
 # ENR145
 
-Repo for Computational Methods for Physicists and Engineers, debut 2026 Spring
+Repo for Computational Methods for Physicists and Engineers
 
-This is the 2nd iteration of 2027 Spring
+Debut 2026 Spring
+
+2nd iteration: 2027 Spring
 
 To visit: https://xlicoe.github.io/ENR145/
 
