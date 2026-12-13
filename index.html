@@ -2,17 +2,6 @@
 <html lang="en">
 
 <head>
-    <!--
-    Optional Google Analytics — uncomment and replace with your ENR 145 measurement ID:
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
-    -->
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ENR 145: Computational Methods | Coe College</title>
@@ -54,7 +43,7 @@
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 1.5rem;
-            background-color: #EEF1F5
+            background-color: #EEF1F5;
         }
 
         body {
@@ -62,6 +51,7 @@
             color: #111315;
             -webkit-font-smoothing: antialiased;
         }
+
         /* Distinct card containers with crisp border, left accent rule, and subtle elevation */
         .content-box {
             background-color: #FFFFFF;
@@ -69,11 +59,25 @@
             border-radius: 0.5rem;
             box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
         }
-        /* Editorial accordion section without heavy drop shadows or colored fills */
+
+        /* Editorial accordion section with clear separation against page background */
         .syllabus-section {
-            background: #FFFFFF;
-            border: 1px solid #E5E7EB;
-            border-radius: 0.375rem;
+            background-color: #FFFFFF;
+            border: 1px solid #CBD5E1;
+            border-left: 3px solid #94A3B8;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            overflow: hidden;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .syllabus-section:hover {
+            border-color: #94A3B8;
+            box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+        }
+
+        .syllabus-section[open] {
+            border-left-color: #9E1B32;
         }
 
         .syllabus-section > summary {
@@ -84,12 +88,13 @@
             gap: 1rem;
             list-style: none;
             padding: 1rem 1.25rem;
+            background-color: #F8FAFC;
             user-select: none;
             transition: background-color 0.12s ease;
         }
 
         .syllabus-section > summary:hover {
-            background-color: #F9FAFB;
+            background-color: #F1F5F9;
         }
 
         .syllabus-section > summary::-webkit-details-marker {
@@ -105,26 +110,28 @@
             display: inline-block;
             width: 0.9rem;
             font-size: 0.75rem;
-            color: #6B7280;
+            color: #475569;
             transition: transform 0.15s ease;
         }
 
         .syllabus-section[open] > summary .caret {
             transform: rotate(90deg);
-            color: #111315;
+            color: #9E1B32;
         }
 
         .syllabus-section[open] > summary {
-            border-bottom: 1px solid #E5E7EB;
+            background-color: #FFFFFF;
+            border-bottom: 1px solid #E2E8F0;
         }
 
         .section-body {
             padding: 1.15rem 1.25rem 1.3rem;
+            background-color: #FFFFFF;
         }
 
         /* Hairline dividers between weeks */
         .week-stack > .week-item + .week-item {
-            border-top: 1px solid #F0F1F3;
+            border-top: 1px solid #E2E8F0;
             padding-top: 1rem;
             margin-top: 1rem;
         }
@@ -144,7 +151,7 @@
             color: #111315;
             font-weight: 500;
             text-decoration: underline;
-            text-decoration-color: #9CA3AF;
+            text-decoration-color: #94A3B8;
             text-underline-offset: 3px;
             transition: color 0.12s ease, text-decoration-color 0.12s ease;
         }
@@ -155,12 +162,12 @@
         }
 
         .res-list .sep {
-            color: #D1D5DB;
+            color: #CBD5E1;
             user-select: none;
         }
 
         .res-soon {
-            color: #9CA3AF;
+            color: #6B7280;
             font-weight: 400;
         }
 
@@ -201,7 +208,7 @@
 
         .sidebar-link .ext {
             font-size: 0.75rem;
-            color: #9CA3AF;
+            color: #64748B;
             flex-shrink: 0;
         }
 
@@ -231,17 +238,10 @@
             </div>
 
             <div class="flex items-center gap-5 flex-shrink-0 text-xs sm:text-sm">
-             <!--   <a href="#course-info" class="hidden md:inline text-coe-slate hover:text-coe-ink">Logistics</a>
-                <a href="#grading" data-open-target="grading" class="hidden md:inline text-coe-slate hover:text-coe-ink">Grading</a> -->
                 <a href="slides/ENR145_2027Spring_Syllabus.pdf" target="_blank" rel="noopener noreferrer"
                     class="text-coe-slate hover:text-coe-ink">Syllabus ↗</a> 
                 <a href="https://github.com/xlicoe/ENR145/" target="_blank" rel="noopener noreferrer"
                     class="text-coe-slate hover:text-coe-ink">GitHub ↗</a> 
-               <!--  <a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73749" target="_blank"
-                    rel="noopener noreferrer"
-                    class="font-medium text-coe-crimson hover:text-coe-crimsonDark underline underline-offset-4">
-                    Moodle Portal ↗
-                </a>-->
             </div>
         </div>
     </div>
@@ -255,16 +255,9 @@
             <h1 class="text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-coe-ink tracking-tight leading-tight max-w-3xl">
                 Computational Methods for Physicists &amp; Engineers
             </h1>
-     <!--       <p class="text-sm sm:text-base text-coe-slate mt-2 max-w-2xl">
-                Applied numerical reasoning, spreadsheets, Python/NumPy, finite element multiphysics simulation (COMSOL), and introductory machine learning.
-            </p> -->
 
             <!-- Primary Actions -->
             <div class="flex flex-wrap items-center gap-3 mt-6">
-            <!--      <a href="slides/ENR145_2027Spring_Syllabus.pdf" target="_blank"
-                    class="inline-flex items-center gap-2 bg-coe-crimson hover:bg-coe-crimsonDark text-white text-sm font-medium px-4 py-2 rounded transition-colors">
-                    Download Syllabus (PDF)
-                </a> -->
                 <a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73749" target="_blank"
                     rel="noopener noreferrer"
                     class="inline-flex items-center gap-2 bg-coe-crimson hover:bg-coe-crimsonDark text-white font-medium px-4 py-2 rounded transition-colors">
@@ -275,7 +268,7 @@
     </header>
 
     <!-- Simple Horizontal Jump Bar -->
-    <nav aria-label="Jump to section" class="bg-white border-b border-coe-line">
+    <nav aria-label="Jump to section" class="bg-slate-50 border-b border-coe-line shadow-sm">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-1">
             <a href="#chapter-1" class="nav-jump" data-open-target="chapter-1">1. Spreadsheets</a>
             <a href="#chapter-2" class="nav-jump" data-open-target="chapter-2">2. Numerical Methods</a>
@@ -317,14 +310,12 @@
                 <div class="flex items-center justify-between pt-2">
                     <h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Schedule <span class="font-normal text-sm text-coe-muted">(15 Weeks)</span></h2>
                     <button type="button" id="toggle-modules-btn"
-                        class="text-xs font-medium text-coe-slate hover:text-coe-ink underline underline-offset-4">
+                        class="text-xs font-medium text-coe-slate hover:text-coe-ink bg-white border border-coe-line rounded px-2.5 py-1 shadow-sm">
                         Collapse all
                     </button>
                 </div>
 
-                <!-- =======================================================
-                     CHAPTER 1: WARM-UP TO SPREADSHEETS (Week 1-2)
-                     ======================================================= -->
+                <!-- CHAPTER 1 -->
                 <details id="chapter-1" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -334,13 +325,11 @@
                       <span class="font-mono text-xs text-coe-muted flex-shrink-0">Week 1-2</span>
                     </summary>
 
-                    
                     <div class="section-body week-stack">
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">1.1)</span>
                             <div class="flex-1 min-w-0">
                                 <h3 class="text-[15px] font-semibold text-coe-ink">Number crunching in spreadsheets</h3>
-                            <!--     <p class="text-sm text-coe-slate mt-1">Basic tasks overview in Excel/Sheets, visualization, trendlines, numerical derivatives, and examples from Spreadsheet Esports.</p>-->
                                 <div class="res-list">
                                     <a href="Prelabs/Google_sheets_ref.pdf" target="_blank">Google Sheets Helper</a>
                                     <span class="sep">&middot;</span>
@@ -355,9 +344,7 @@
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     CHAPTER 2: PRE-COMPUTATIONAL NUMERICAL METHODS (Weeks 2–3)
-                     ======================================================= -->
+                <!-- CHAPTER 2 -->
                 <details id="chapter-2" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -367,8 +354,6 @@
                         <span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 2–3</span>
                     </summary>
                     <div class="section-body week-stack">
-
-                        <!-- Week 2 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.1)</span>
                             <div class="flex-1 min-w-0">
@@ -389,7 +374,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 3 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.2)</span>
                             <div class="flex-1 min-w-0">
@@ -406,13 +390,10 @@
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     CHAPTER 3: CODING BASICS — KAREL THE ROBOT (Weeks 4–5)
-                     ======================================================= -->
+                <!-- CHAPTER 3 -->
                 <details id="chapter-3" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -422,8 +403,6 @@
                         <span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 4–5</span>
                     </summary>
                     <div class="section-body week-stack">
-
-                        <!-- Week 4 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.1) </span>
                             <div class="flex-1 min-w-0">
@@ -439,7 +418,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 5 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.2)</span>
                             <div class="flex-1 min-w-0">
@@ -455,13 +433,10 @@
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     CHAPTER 4: INTRO TO PYTHON & GOOGLE COLAB (Weeks 6–8)
-                     ======================================================= -->
+                <!-- CHAPTER 4 -->
                 <details id="chapter-4" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -471,12 +446,10 @@
                         <span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 6–8</span>
                     </summary>
                     <div class="section-body week-stack">
-
                         <p class="text-xs text-coe-muted pb-1">
                             Note: Download <code class="font-mono text-coe-ink">.ipynb</code> notebook files and open them in <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="underline text-coe-ink hover:text-coe-crimson">Google Colab</a>.
                         </p>
 
-                        <!-- Week 6 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.1)</span>
                             <div class="flex-1 min-w-0">
@@ -496,7 +469,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 7 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.2)</span>
                             <div class="flex-1 min-w-0">
@@ -521,7 +493,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 8 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.3)</span>
                             <div class="flex-1 min-w-0">
@@ -540,13 +511,10 @@
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     CHAPTER 5: COMSOL MULTIPHYSICS & SCAFFOLDED SIMULATION PROJECT (Weeks 9–15)
-                     ======================================================= -->
+                <!-- CHAPTER 5 -->
                 <details id="chapter-5" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -556,8 +524,6 @@
                         <span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 9–15</span>
                     </summary>
                     <div class="section-body week-stack">
-
-                        <!-- Week 9 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.1)</span>
                             <div class="flex-1 min-w-0">
@@ -574,7 +540,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 10 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.2)</span>
                             <div class="flex-1 min-w-0">
@@ -592,7 +557,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 11 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.3)</span>
                             <div class="flex-1 min-w-0">
@@ -611,7 +575,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 13 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.4)</span>
                             <div class="flex-1 min-w-0">
@@ -626,7 +589,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 14 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.5)</span>
                             <div class="flex-1 min-w-0">
@@ -638,7 +600,6 @@
                             </div>
                         </div>
 
-                        <!-- Week 15 -->
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.6)</span>
                             <div class="flex-1 min-w-0">
@@ -649,13 +610,10 @@
                                 <p class="text-sm text-coe-slate mt-1">Final technical storytelling presentation highlighting your multiphysics setup, parametric insights, and post-processed visualizations.</p>
                             </div>
                         </div>
-
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     CHAPTER 6: ADDITIONAL DIGITAL TOOLBOXES & MACHINE LEARNING
-                     ======================================================= -->
+                <!-- CHAPTER 6 -->
                 <details id="chapter-6" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -682,9 +640,7 @@
                     </div>
                 </details>
 
-                <!-- =======================================================
-                     POLICIES & GRADING
-                     ======================================================= -->
+                <!-- POLICIES & GRADING -->
                 <div class="pt-3">
                     <h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Policies &amp; Grading</h2>
                 </div>
@@ -706,18 +662,17 @@
                             </p>
                         </div>
 
-                        <!-- Clean Specifications Table -->
                         <div class="overflow-x-auto border border-coe-line rounded">
                             <table class="w-full text-left border-collapse text-sm">
                                 <thead>
-                                    <tr class="bg-gray-50 border-b border-coe-line text-xs font-semibold text-coe-ink">
+                                    <tr class="bg-slate-50 border-b border-coe-line text-xs font-semibold text-coe-ink">
                                         <th class="py-2.5 px-3.5">Final Grade</th>
                                         <th class="py-2.5 px-3.5">Assignments (16)</th>
                                         <th class="py-2.5 px-3.5">Pop-Quizzes (20)</th>
                                         <th class="py-2.5 px-3.5">Presentations &amp; Demos (5)</th>
                                     </tr>
                                 </thead>
-                                <tbody class="divide-y divide-gray-200 text-coe-ink">
+                                <tbody class="divide-y divide-slate-200 text-coe-ink">
                                     <tr>
                                         <td class="py-2 px-3.5 font-semibold">A</td>
                                         <td class="py-2 px-3.5">&ge; 12</td>
@@ -777,7 +732,7 @@
                                 <strong>Mandatory AI Appendix:</strong> Append an &ldquo;AI Appendix&rdquo; to any assignment where generative AI was used, including a <strong>Prompt Log</strong> of the specific prompts entered.
                             </li>
                             <li>
-                                <strong>Code &amp; Image Labeling:</strong> Wrap AI-generated code blocks between <code class="font-mono text-xs bg-gray-100 px-1 py-0.5 rounded">### Begin AI Code ###</code> and <code class="font-mono text-xs bg-gray-100 px-1 py-0.5 rounded">### End AI Code ###</code>, and caption generated images (e.g., <code class="font-mono text-xs bg-gray-100 px-1 py-0.5 rounded">[Image generated by XXX generator]</code>).
+                                <strong>Code &amp; Image Labeling:</strong> Wrap AI-generated code blocks between <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### Begin AI Code ###</code> and <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### End AI Code ###</code>, and caption generated images (e.g., <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">[Image generated by XXX generator]</code>).
                             </li>
                             <li>
                                 <strong>Verification Rule:</strong> Uncited or unverified AI-generated content receives zero credit toward your final grade.
@@ -792,8 +747,8 @@
             <aside class="md:col-span-4 min-w-0 space-y-6">
 
                 <!-- Logistics & Instructor -->
-                <section id="course-info" class="bg-white border border-coe-line rounded-md p-5 space-y-4 text-sm">
-                    <h2 class="text-base font-semibold text-coe-ink border-b border-coe-line pb-2.5">Logistics &amp; Instructor</h2>
+                <section id="course-info" class="content-box p-5 space-y-4 text-sm">
+                    <h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Logistics &amp; Instructor</h2>
 
                     <div>
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Instructor</p>
@@ -806,7 +761,7 @@
                         </p>
                     </div>
 
-                    <div class="border-t border-coe-line pt-3.5">
+                    <div class="border-t border-slate-200 pt-3.5">
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1.5">Lectures &middot; Peterson 115</p>
                         <div class="space-y-1 text-coe-ink">
                             <div class="flex justify-between">
@@ -820,7 +775,7 @@
                         </div>
                     </div>
 
-                    <div class="border-t border-coe-line pt-3.5">
+                    <div class="border-t border-slate-200 pt-3.5">
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Student Hours (Walk-In)</p>
                         <p class="text-coe-slate">Mon 11:00 AM – 3:00 PM</p>
                         <p class="text-coe-slate">Fri 1:00 PM – 3:00 PM</p>
@@ -834,8 +789,8 @@
                 </section>
 
                 <!-- Course Tools & References -->
-                <section class="bg-white border border-coe-line rounded-md p-5 space-y-4 text-sm">
-                    <h2 class="text-base font-semibold text-coe-ink border-b border-coe-line pb-2.5">Tools &amp; References</h2>
+                <section class="content-box p-5 space-y-4 text-sm">
+                    <h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Tools &amp; References</h2>
 
                     <div>
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">General &amp; Environments</p>
@@ -847,7 +802,7 @@
                         </ul>
                     </div>
 
-                    <div class="border-t border-coe-line pt-3.5">
+                    <div class="border-t border-slate-200 pt-3.5">
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 1–2 &middot; Spreadsheets &amp; Numerical</p>
                         <ul class="space-y-0.5">
                             <li><a href="https://support.microsoft.com/en-us/excel" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Microsoft Excel Help &amp; Training</span><span class="ext">↗</span></a></li>
@@ -858,7 +813,7 @@
                         </ul>
                     </div>
 
-                    <div class="border-t border-coe-line pt-3.5">
+                    <div class="border-t border-slate-200 pt-3.5">
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 3–4 &middot; Karel &amp; Python</p>
                         <ul class="space-y-0.5">
                             <li><a href="https://codeinplace.stanford.edu/public/studenthome#welcome" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Stanford Code in Place (Karel)</span><span class="ext">↗</span></a></li>
@@ -867,7 +822,7 @@
                         </ul>
                     </div>
 
-                    <div class="border-t border-coe-line pt-3.5">
+                    <div class="border-t border-slate-200 pt-3.5">
                         <p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 5–6 &middot; Multiphysics &amp; ML</p>
                         <ul class="space-y-0.5">
                             <li><a href="https://www.comsol.com/multiphysics" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>COMSOL Multiphysics Cyclopedia</span><span class="ext">↗</span></a></li>
