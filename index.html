@@ -1,17 +1,3868 @@
+
+Gemini
+New chat
+Library
+Images
+Scheduled
+Daily brief
+
+More
+New notebook
+Electronic
+Financial Transaction Ledger and Bank Statements
+DOL grant blitz
+All notebooks
+Why BJTs Are Still Relevant
+Syllabus and Grading Update
+4003A Voltage Output Limits
+RLC Circuits in Calculus
+Physics Program Update
+Hydrophilic Pillar Droplet Retention
+Linear Regression Course
+Excel Course Module Plan
+LED Electronics Labs
+2D Stress and Strain
+Lagrangian Multipliers in Physics Walkthrough
+Soda-Lime Glass Heating
+Perceptron in Excel
+Visual Neural Networks
+Arduino Ventuno Curriculum
+ESP32 Boards for Self-Balancing Robot
+Connecting High-Current Regulators Without Soldering
+Why Bode Plots Use LTI Systems
+Polishing a Unique Recommendation Letter
+Understanding Ruler Scale Divisions
+Damped Harmonic Oscillator Phase Space
+Understanding Poisson Bracket $\{q_1, q_2\}=0$
+Jacobian Determinant in Phase Space Volume
+Boltzmann's Phase-Space Volume Derivation
+Liouville's Theorem in Gas Theory
+Hamiltonian Mechanics of Climbing Monkeys
+Python Hamiltonian Phase Space Visualization
+Hamiltonian Mechanics in Electromagnetism
+Conversation with Gemini
+preview in canvas is not working for the latest update
+
+I will now update index.html with the complete, unbroken HTML document so that the Canvas live preview renders properly with the decorative header SVG pattern, #E2E8F0 background, #B8C4D4 card borders, and collapsible Course Overview.
+
+ENR 145 Spring 2027 Course Website
+Dec 13, 1:14 PM
+I have restored the complete index.html file in the canvas (fixing a truncated style tag from the previous patch). You can click Preview in the top right of the editor to inspect the live webpage.
+
+the pattern looks bit ugly, make it into some pattern that requirement computaoitonal, simulation, and nueroal network
+
+I will now update the header SVG decoration in index.html to feature a three-part technical illustration representing Computation (binary/matrix grid), Simulation (aerodynamic foil with streamlines and finite-element mesh), and a Neural Network (multi-layer perceptron graph), while preserving the rest of the page intact.
+
+ENR 145 Spring 2027 Course Website
+Dec 13, 1:14 PM
+I have replaced the header graphic in index.html with a clean three-stage schematic flowing from Computation (a bracketed 4×4 binary matrix), through Simulation (CFD streamlines passing around a finite-element meshed airfoil), into a Neural Network (a 3–4–2 multilayer perceptron with an active crimson inference path). Click Preview in the editor to inspect how it looks.
+
+please regenerate the codes as canvas is broken again for the latest update
+
+I will now generate the complete, unbroken index.html file with the three-part technical SVG header illustration (Computation, Multiphysics Simulation, and Neural Network), #E2E8F0 slate-grey background, #B8C4D4 card borders, and collapsible Course Overview so it renders cleanly in the Canvas preview.
+
+ENR 145 Spring 2027 Course Website
+Dec 13, 1:14 PM
+I have written the complete index.html file into the canvas editor with the three-stage header graphic (Computation matrix, Multiphysics Simulation CFD streamlines and FEA mesh, and Neural Network graph), #E2E8F0 slate-grey background, and #B8C4D4 card borders. You can now click Preview in the top right of the editor to view the rendered webpage.
+
+man still not looking good, please generate some randome geometric mesh looking accents
+
+I will now replace the static header graphic with a dynamically generated, subtle triangulated geometric mesh canvas in the header card that adapts cleanly across screen sizes.
+
+ENR 145 Spring 2027 Course Website
+Dec 13, 1:14 PM
+I replaced the static SVG in the header with a responsive <canvas> generator (drawHeaderMesh) that renders a jittered triangulated mesh with translucent slate and Coe Crimson facets, wireframe edges, and vertex nodes that fade smoothly behind the title text. Click Preview in the editor to check the updated header accent.
+
+let's try a old school terminal theme
+
+Your old-school CRT / UNIX terminal version of the course page (ENR145_Terminal_Theme.html) is ready, keeping all Spring 2027 modules, links, policies, and collapsible accordions intact.
+
+HTML icon
+ENR145_Terminal_Theme
+ HTML 
+Terminal Theme Highlights
+Self-Contained Phosphor Palette: Obsidian CRT background (#070B08), phosphor-green primary text (#39FF6E), warm amber highlights (#FFB000) for section flags and due dates, sharp 1px terminal panel borders, and a subtle CRT scanline overlay that stays unobtrusive during reading.
+
+Shell Header & ASCII Watermark: Features a shell prompt bar (guest@coe-edu:~/ENR145$ cat course.info), blinking block cursor (█), an ASCII diagram representing matrix computation, CFD/FEA flow, and neural networks, plus bracketed CLI jump tabs ([1. Spreadsheets] through [Policies & Grading]).
+
+Full Interactive Functionality: Preserves the collapsible README.md — Course Overview, EP1–EP5 + Digital Toolboxes accordions, [Collapse all] / [Expand all] toggle, and auto-opening jump links with zero external CSS/JS framework dependencies so it renders identically on GitHub Pages.
+
+If you prefer an amber monochrome CRT (#FFB000 primary text on #0D0904) or classic IBM/DOS blue-and-white variant instead of phosphor green, let me know and I can swap the CSS variables in seconds.
+
+can you open canvas of the updated site
+
+I will now update the canvas with the old-school CRT terminal theme for the ENR 145: Computational Methods for Physicists & Engineers (Spring 2027) course website so you can inspect and preview it.
+
+ENR 145 Spring 2027 Course Website
+Dec 13, 1:14 PM
+Click Preview in the top right of the editor to view the CRT terminal theme in the canvas.
+
+is there a way to run two theme, and option to swtich?
+
+Yes — the easiest and cleanest way on GitHub Pages is to drive both themes with CSS custom properties (data-theme="academic" vs. data-theme="terminal" on <html>) and include a toggle button in the top bar that saves the visitor's preference in localStorage.
+
+Here is the combined, self-contained index.html file with zero external framework dependencies:
+
+HTML icon
+index
+ HTML 
+How It Works
+One-Click Switch in the Top Bar: Clicking >_ Terminal Mode / ☀ Academic Light in the top-right institutional bar swaps the data-theme attribute on <html>, switching typography, colors, borders, scanlines, and the header artwork (triangulated geometric mesh in Academic Light vs. ASCII schematic + blinking cursor in Terminal Mode) instantaneously.
+
+Persistent Preference: A tiny inline script in <head> reads localStorage.getItem('enr145_theme') before the page paints so returning students stay in whichever theme they picked without any white flash.
+
+Default Theme: Defaults to Academic Light (data-theme="academic"). If you want the retro CRT terminal to be the default for first-time visitors instead, change data-theme="academic" on line 2 to data-theme="terminal".
+
+can you show me the site in canvas so I can validate, and would this theme change viable on github?
+
+Yes—this dual-theme setup is 100% viable and completely reliable on GitHub Pages.
+
+Because GitHub Pages serves static HTML, CSS, and client-side JavaScript directly from your repository, everything in index.html works natively in the visitor's browser with zero server-side processing:
+
+Zero External CSS/JS Dependencies: All layout rules and both themes (academic and terminal) live in self-contained <style> variables inside index.html, so there is no external framework that could fail to load.
+
+Client-Side localStorage: GitHub Pages supports localStorage normally per origin (xlicoe.github.io), so a student's chosen theme persists across page reloads and visits.
+
+I will now load the complete dual-theme index.html into the canvas so you can test the >_ Terminal Mode / ☀ Academic Light toggle in the live preview.
+
+ENR 145 Spring 2027 Course Website
+
+
+
+You can now click Preview in the top right of the editor and test the >_ Terminal Mode / ☀ Academic Light toggle button in the top bar.
+
 <!DOCTYPE html>
+
 <html lang="en">
+
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ENR 145 Computational Methods | Coe College</title>
+
+
+
+<!-- Fonts: Inter (body & headings), JetBrains Mono (course numbers & code) -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+
+rel="stylesheet">
+
+
+
+<!-- Tailwind CSS -->
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+fontFamily: {
+
+sans: ['"Inter"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+
+mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+
+},
+
+colors: {
+
+coe: {
+
+crimson: '#9E1B32',
+
+crimsonDark: '#7F1528',
+
+ink: '#111315',
+
+slate: '#374151',
+
+muted: '#6B7280',
+
+line: '#CBD5E1',
+
+paper: '#EEF1F5',
+
+}
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+
+
+<style>
+
+html {
+
+scroll-behavior: smooth;
+
+scroll-padding-top: 1.5rem;
+
+background-color: #E2E8F0;
+
+}
+
+
+
+body {
+
+background-color: #E2E8F0 !important;
+
+color: #111315;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+
+
+/* Distinct card containers with crisp border, left accent rule, and subtle elevation */
+
+.content-box {
+
+background-color: #FFFFFF;
+
+border: 1px solid #CBD5E1;
+
+border-radius: 0.5rem;
+
+box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+
+}
+
+
+
+/* Editorial accordion section with clear separation against page background */
+
+.syllabus-section {
+
+background-color: #FFFFFF;
+
+border: 1px solid #CBD5E1;
+
+border-left: 3px solid #94A3B8;
+
+border-radius: 0.5rem;
+
+box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+
+overflow: hidden;
+
+transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+}
+
+
+
+.syllabus-section:hover {
+
+border-color: #94A3B8;
+
+box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+
+}
+
+
+
+.syllabus-section[open] {
+
+border-left-color: #9E1B32;
+
+}
+
+
+
+.syllabus-section > summary {
+
+cursor: pointer;
+
+display: flex;
+
+align-items: baseline;
+
+justify-content: space-between;
+
+gap: 1rem;
+
+list-style: none;
+
+padding: 1rem 1.25rem;
+
+background-color: #F8FAFC;
+
+user-select: none;
+
+transition: background-color 0.12s ease;
+
+}
+
+
+
+.syllabus-section > summary:hover {
+
+background-color: #F1F5F9;
+
+}
+
+
+
+.syllabus-section > summary::-webkit-details-marker {
+
+display: none;
+
+}
+
+
+
+.syllabus-section > summary:focus-visible {
+
+outline: 2px solid #9E1B32;
+
+outline-offset: -2px;
+
+}
+
+
+
+.caret {
+
+display: inline-block;
+
+width: 0.9rem;
+
+font-size: 0.75rem;
+
+color: #475569;
+
+transition: transform 0.15s ease;
+
+}
+
+
+
+.syllabus-section[open] > summary .caret {
+
+transform: rotate(90deg);
+
+color: #9E1B32;
+
+}
+
+
+
+.syllabus-section[open] > summary {
+
+background-color: #FFFFFF;
+
+border-bottom: 1px solid #E2E8F0;
+
+}
+
+
+
+.section-body {
+
+padding: 1.15rem 1.25rem 1.3rem;
+
+background-color: #FFFFFF;
+
+}
+
+
+
+/* Hairline dividers between weeks */
+
+.week-stack > .week-item + .week-item {
+
+border-top: 1px solid #E2E8F0;
+
+padding-top: 1rem;
+
+margin-top: 1rem;
+
+}
+
+
+
+/* High-contrast inline resource links separated by middle dots */
+
+.res-list {
+
+display: flex;
+
+flex-wrap: wrap;
+
+align-items: center;
+
+gap: 0.25rem 0.5rem;
+
+margin-top: 0.45rem;
+
+font-size: 0.875rem;
+
+line-height: 1.5;
+
+}
+
+
+
+.res-list a {
+
+color: #111315;
+
+font-weight: 500;
+
+text-decoration: underline;
+
+text-decoration-color: #94A3B8;
+
+text-underline-offset: 3px;
+
+transition: color 0.12s ease, text-decoration-color 0.12s ease;
+
+}
+
+
+
+.res-list a:hover {
+
+color: #9E1B32;
+
+text-decoration-color: #9E1B32;
+
+}
+
+
+
+.res-list .sep {
+
+color: #CBD5E1;
+
+user-select: none;
+
+}
+
+
+
+.res-soon {
+
+color: #6B7280;
+
+font-weight: 400;
+
+}
+
+
+
+/* Sub-navigation chapter links */
+
+.nav-jump {
+
+display: inline-block;
+
+padding: 0.65rem 0.65rem;
+
+font-size: 0.84rem;
+
+font-weight: 500;
+
+color: #374151;
+
+border-bottom: 2px solid transparent;
+
+white-space: nowrap;
+
+transition: color 0.12s ease, border-color 0.12s ease;
+
+}
+
+
+
+.nav-jump:hover {
+
+color: #111315;
+
+border-bottom-color: #9E1B32;
+
+}
+
+
+
+/* Sidebar clean text links */
+
+.sidebar-link {
+
+display: flex;
+
+align-items: baseline;
+
+justify-content: space-between;
+
+gap: 0.5rem;
+
+padding: 0.25rem 0;
+
+font-size: 0.875rem;
+
+color: #1F2937;
+
+text-decoration: none;
+
+}
+
+
+
+.sidebar-link:hover span:first-child {
+
+color: #9E1B32;
+
+text-decoration: underline;
+
+text-underline-offset: 3px;
+
+}
+
+
+
+.sidebar-link .ext {
+
+font-size: 0.75rem;
+
+color: #64748B;
+
+flex-shrink: 0;
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+html {
+
+scroll-behavior: auto;
+
+}
+
+.caret {
+
+transition: none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+
+<body id="top" class="font-sans text-coe-ink min-h-screen flex flex-col">
+
+
+
+<!-- Top Institutional Rule & Bar -->
+
+<div class="border-t-[3px] border-coe-crimson bg-white border-b border-coe-line">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4 text-sm">
+
+<div class="flex items-center gap-2.5 min-w-0">
+
+<img src="webdev/Coe_logo.jpeg" alt="Coe College"
+
+class="h-6 w-6 object-contain rounded-sm flex-shrink-0"
+
+onerror="this.style.display='none';">
+
+<span class="font-semibold text-coe-ink tracking-tight">Coe College</span>
+
+<span class="text-gray-300 hidden sm:inline">/</span>
+
+<span class="text-coe-slate hidden sm:inline truncate">Department of Physics | Engineering Physics</span>
+
+</div>
+
+
+
+<div class="flex items-center gap-5 flex-shrink-0 text-xs sm:text-sm">
+
+<a href="slides/ENR145_2027Spring_Syllabus.pdf" target="_blank" rel="noopener noreferrer"
+
+class="text-coe-slate hover:text-coe-ink">Syllabus ↗</a>
+
+<a href="https://github.com/xlicoe/ENR145/" target="_blank" rel="noopener noreferrer"
+
+class="text-coe-slate hover:text-coe-ink">GitHub Repo ↗</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Clean Editorial Course Header -->
+
+<header class="bg-white border-b border-coe-line">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+<p class="font-mono text-xs sm:text-sm text-coe-slate mb-2">
+
+ENR 145 &middot; Spring 2027 (Jan 13 – May 6) &middot; Peterson 115
+
+</p>
+
+<h1 class="text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-coe-ink tracking-tight leading-tight max-w-3xl">
+
+Computational Methods for Physicists &amp; Engineers
+
+</h1>
+
+
+
+<!-- Primary Actions -->
+
+<div class="flex flex-wrap items-center gap-3 mt-6">
+
+<a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73749" target="_blank"
+
+rel="noopener noreferrer"
+
+class="inline-flex items-center gap-2 bg-coe-crimson hover:bg-coe-crimsonDark text-white font-medium px-4 py-2 rounded transition-colors">
+
+Assignment Submission Portal ↗
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- Simple Horizontal Jump Bar -->
+
+<nav aria-label="Jump to section" class="bg-slate-50 border-b border-coe-line shadow-sm">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-1">
+
+<span
+
+class="font-mono text-[10px] font-semibold uppercase tracking-widest text-gray-400 mr-2 py-2.5">Navbar:</span>
+
+<a href="#chapter-1" class="nav-jump" data-open-target="chapter-1">1. Spreadsheets</a>
+
+<a href="#chapter-2" class="nav-jump" data-open-target="chapter-2">2. Numerical Methods</a>
+
+<a href="#chapter-3" class="nav-jump" data-open-target="chapter-3">3. Karel the Robot</a>
+
+<a href="#chapter-4" class="nav-jump" data-open-target="chapter-4">4. Python &amp; NumPy</a>
+
+<a href="#chapter-5" class="nav-jump" data-open-target="chapter-5">5. COMSOL</a>
+
+<a href="#chapter-6" class="nav-jump" data-open-target="chapter-6">6. Digital toolboxes</a>
+
+<a href="#grading" class="nav-jump" data-open-target="grading">Policies &amp; Grading</a>
+
+</div>
+
+</nav>
+
+
+
+<!-- Main Two-Column Content -->
+
+<main class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
+
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+
+
+
+<!-- Left Column: Syllabus Overview, Schedule & Policies (8 Cols) -->
+
+<div class="md:col-span-8 min-w-0 space-y-6">
+
+
+
+<!-- Concise Course Overview (Collapsible) -->
+
+<details id="overview" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Course Overview</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">README</span>
+
+</summary>
+
+<div class="section-body space-y-3 text-[15px] text-coe-slate leading-relaxed">
+
+<p>
+
+Modern physicists and engineers rely on computation to model, test, and interpret complex physical systems. ENR 145 emphasizes engineering application, mathematical intuition, and problem-solving using practical tools—from spreadsheets and vectorized Python/NumPy to finite element simulation (COMSOL) and introductory machine learning workflows.
+
+</p>
+
+<p>
+
+Throughout the term, you will also tryout practical digital workflows—including Google Colab notebooks, a personal GitHub Pages site, clear technical slide decks, and a scaffolded multiphysics simulation project.
+
+</p>
+
+</div>
+
+</details>
+
+
+
+<!-- Schedule Header & Collapse Toggle -->
+
+<div class="flex items-center justify-between pt-2">
+
+<h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Schedule <span class="font-normal text-sm text-coe-muted">(15 Weeks)</span></h2>
+
+<button type="button" id="toggle-modules-btn"
+
+class="text-xs font-medium text-coe-slate hover:text-coe-ink bg-white border border-coe-line rounded px-2.5 py-1 shadow-sm">
+
+Collapse all
+
+</button>
+
+</div>
+
+
+
+<!-- CHAPTER 1 -->
+
+<details id="chapter-1" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP1. Warm-up to Spreadsheets</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Week 1-2</span>
+
+</summary>
+
+
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">1.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Number crunching in spreadsheets</h3>
+
+<div class="res-list">
+
+<a href="Prelabs/Google_sheets_ref.pdf" target="_blank">Google Sheets Helper</a>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Spreadsheet Workbook (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Assignment #1 (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 2 -->
+
+<details id="chapter-2" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP2. Pre-Computational: Numerical Methods</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 2–3</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Binary, Hexadecimal &amp; Digital Color Encoding
+
+<!-- <span class="font-normal text-xs text-coe-crimson ml-1.5">— In-Class Tech Demo</span>-->
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: RGB and Hex digital color-code conversion.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP1v2.pdf" target="_blank">Slides #1</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_01.pdf" target="_blank">Prelab #1</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_01.5.pdf" target="_blank">Prelab #1.5</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_01.pdf" target="_blank">RGB/Hex Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Boolean Logic &amp; Extended Hamming (16,11) Error Correction</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: Hand calculation of extended Hamming (16,11) encoding &amp; error correction.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP2v1.pdf" target="_blank">Slides #2</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_02.pdf" target="_blank">Prelab #2</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_03.pdf" target="_blank">Prelab #3</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_02.pdf" target="_blank">Hamming (16,11) Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 3 -->
+
+<details id="chapter-3" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP3. Coding Basics: Karel the Robot</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 4–5</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.1) </span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Sequential Logic, Parameterized Functions &amp; Iteration</h3>
+
+
+<div class="res-list">
+
+<a href="https://codeinplace.stanford.edu/public/studenthome#welcome" target="_blank" rel="noopener noreferrer">Stanford Code in Place ↗</a>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Karel Practice Set (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Decomposition, Step-Wise Refinement &amp; Maze Runner
+
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: Program an autonomous grid maze solver.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Maze Runner Deliverable (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 4 -->
+
+<details id="chapter-4" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP4. Intro to Python &amp; Google Colab</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 6–8</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<p class="text-xs text-coe-muted pb-1">
+
+Note: Right click the <code class="font-mono text-coe-ink">.ipynb</code> link and chose to "save as" to download the notebook files. Open them in <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="underline text-coe-ink hover:text-coe-crimson">Google Colab</a>.
+
+</p>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Vanilla Python &amp; NumPy Linear Algebra</h3>
+
+<p class="text-sm text-coe-slate mt-1">Transitioning from nested loops to NumPy matrix arrays.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP3v2.pdf" target="_blank">Slides #3</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_EP4v2.pdf" target="_blank">Slides #4</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/hamming_python_101_class.ipynb" download>Hamming Python 101 (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/traffic_control_201b_class.ipynb" download>Traffic Control 201 (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_04.pdf" target="_blank">Assignment #4</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+NumPy Bitwise Ops, Broadcasting
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Shapes, reshaping, broadcasting, parity verification, plus Digital Toolbox session on building &amp; deploying a GitHub Pages site.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP6v1.pdf" target="_blank">Slides #6</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/Hamming_numpy_test_updated.ipynb" download>Hamming NumPy (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/More_numpy_stuff_class.ipynb" download>More NumPy Stuff (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_03.pdf" target="_blank">GitHub Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.3)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Scientific Plotting and Curve Fitting </h3>
+
+<p class="text-sm text-coe-slate mt-1">Curve fitting, package installation, heatmaps; Deliverable: Implementing an automated Hamming (256,248) encoder/decoder.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP7v1.pdf" target="_blank">Slides #7</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/Visual_in_python.pdf" target="_blank">Visuals in Python</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/curve_fitting_speedrun.ipynb" download>Curve Fitting Speedrun (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/Heat_map_code_for_class.ipynb" download>Example Heatmap (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_05.pdf" target="_blank">Hamming (256,248) Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 5 -->
+
+<details id="chapter-5" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP5. COMSOL Multiphysics </span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 9–15</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+FEA &amp; CFD Crash Course + COMSOL Workflow
+
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Walkthrough</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP8v1.pdf" target="_blank">Slides #8</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_06.pdf" target="_blank">Assignment #6</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Solid Mechanics &amp; Heat Transfer Workshop</h3>
+
+<p class="text-sm text-coe-slate mt-1">Hands-on structural &amp; thermal modeling.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP9v1.pdf" target="_blank">Slides #9</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_EP10v1.pdf" target="_blank">Slides #10</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_07.pdf" target="_blank">Assignment #7</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_08.pdf" target="_blank">Assignment #8</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.3)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Multiphysics Coupling
+
+<span class="font-normal text-xs text-coe-crimson ml-1.5">— Technical Report Due</span>
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Decompose and iteratively build a multiphysics simulation.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP11v1.pdf" target="_blank">Slides #11</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_09.pdf" target="_blank">Assignment #9</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_10.pdf" target="_blank">Coupled Multiphysics Report</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.4)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Scaffolded COMSOL Simulation Project
+
+<span class="font-normal text-xs text-coe-crimson ml-1.5">— Simulation Proposal Due</span>
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Define governing physics, boundary conditions, and domain-coupling architecture for your scaffolded COMSOL project.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_final_project_proposal_temp.pdf" target="_blank">Simulation Proposal Template</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 6 -->
+
+<details id="chapter-6" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Digital Toolboxes &amp; Intro to Machine Learning</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">...</span>
+
+</summary>
+
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 01</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">GitHub Pages</h3>
+
+<p class="text-sm text-coe-slate mt-1">Vibe code your own site.</p>
+
+<div class="res-list">
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_03.pdf" target="_blank">GitHub Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 02</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">UMAP Visualization</h3>
+
+<p class="text-sm text-coe-slate mt-1">Advanced dimensionality reduction (UMAP).</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">UMAP &amp; ML Colab Notebook (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 03</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">ML Foundationss</h3>
+
+<p class="text-sm text-coe-slate mt-1">Conceptual foundations of machine learning.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">UMAP &amp; ML Colab Notebook (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">ML &amp; AI Workflow Assignment (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 04</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Responsible AI</h3>
+
+<p class="text-sm text-coe-slate mt-1">Using AI tools to generate boilerplate code, debug, and documenting.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">ML &amp; AI Workflow Assignment (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</details>
+
+
+
+<!-- POLICIES & GRADING -->
+
+<div class="pt-3">
+
+<h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Policies &amp; Grading</h2>
+
+</div>
+
+
+
+<!-- Mastery Grading & Tokens -->
+
+<details id="grading" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Mastery Grading: The Learning Loop &amp; Tokens</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">...</span>
+
+</summary>
+
+<div class="section-body space-y-5 text-sm text-coe-slate leading-relaxed">
+
+<div>
+
+<h3 class="font-semibold text-coe-ink mb-1.5">Three-Tier Evaluation Scale (No Partial Credit)</h3>
+
+<p>
+
+Engineering design is iterative. Every submission is evaluated as <strong class="text-coe-ink">0 (Retry)</strong>, <strong class="text-coe-ink">1 (Success)</strong>, or <strong class="text-coe-ink">Exemplary (+1 bonus point)</strong>. Preferred submission format is a PDF export of Microsoft PowerPoint or Google Slides via Moodle; legible handwritten notes are accepted for standard credit but are ineligible for <em>Exemplary</em> marks.
+
+</p>
+
+</div>
+
+
+
+<div class="overflow-x-auto border border-coe-line rounded">
+
+<table class="w-full text-left border-collapse text-sm">
+
+<thead>
+
+<tr class="bg-slate-50 border-b border-coe-line text-xs font-semibold text-coe-ink">
+
+<th class="py-2.5 px-3.5">Final Grade</th>
+
+<th class="py-2.5 px-3.5">Assignments (16)</th>
+
+<th class="py-2.5 px-3.5">Pop-Quizzes (20)</th>
+
+<th class="py-2.5 px-3.5">Presentations &amp; Demos (5)</th>
+
+</tr>
+
+</thead>
+
+<tbody class="divide-y divide-slate-200 text-coe-ink">
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">A</td>
+
+<td class="py-2 px-3.5">&ge; 12</td>
+
+<td class="py-2 px-3.5">&ge; 15</td>
+
+<td class="py-2 px-3.5">&ge; 3</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">B</td>
+
+<td class="py-2 px-3.5">&ge; 10</td>
+
+<td class="py-2 px-3.5">&ge; 12</td>
+
+<td class="py-2 px-3.5">&ge; 2</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">C</td>
+
+<td class="py-2 px-3.5">&ge; 8</td>
+
+<td class="py-2 px-3.5">&ge; 10</td>
+
+<td class="py-2 px-3.5">&ge; 1</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">D</td>
+
+<td class="py-2 px-3.5">&ge; 5</td>
+
+<td class="py-2 px-3.5">&ge; 6</td>
+
+<td class="py-2 px-3.5">0</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+<p>
+
+<strong class="text-coe-ink">F Grades &amp; Plus/Minus (+/-) Modifiers:</strong> A grade of <strong class="text-coe-ink">F</strong> is assigned if the minimum criteria for a D are not met. Satisfying all criteria for a base grade while sitting 1 point short of the next higher grade in a single category earns a <strong class="text-coe-ink">(+)</strong> modifier (e.g., B+). Falling 1 point short in a single category for a target tier without an <em>Exemplary</em> bonus point to cover it may earn a <strong class="text-coe-ink">(&minus;)</strong> modifier (e.g., B-) at the instructor&rsquo;s discretion.
+
+</p>
+
+
+
+<div class="pt-4 border-t border-coe-line">
+
+<h3 class="font-semibold text-coe-ink mb-1.5">Revisions &amp; Token Policy</h3>
+
+<p>
+
+Every assignment receiving a <strong class="text-coe-ink">Retry (0)</strong> includes one free revision attempt submitted within <strong class="text-coe-ink">7 days</strong> of feedback. You start the semester with <strong class="text-coe-ink">5 tokens</strong>; spending <strong class="text-coe-ink">1 token</strong> grants either a <strong class="text-coe-ink">36-hour deadline extension</strong> on any homework or report, or an additional revision attempt beyond the first free retry.
+
+</p>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- AI Policy -->
+
+<details id="ai-policy" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Generative AI Policy: Roller Skates, Not Crutches</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">...</span>
+
+</summary>
+
+<div class="section-body space-y-3 text-sm text-coe-slate leading-relaxed">
+
+<p>
+
+AI tools (ChatGPT, Gemini, Copilot) are permitted to explain error messages, generate boilerplate code, or brainstorm ideas—never to replace independent thought. Copy-pasting code you do not understand or cannot explain is prohibited.
+
+</p>
+
+<ul class="list-disc pl-5 space-y-2 text-coe-ink">
+
+<li>
+
+<strong>Mandatory AI Appendix:</strong> Append an &ldquo;AI Appendix&rdquo; to any assignment where generative AI was used, including a <strong>Prompt Log</strong> of the specific prompts entered.
+
+</li>
+
+<li>
+
+<strong>Code &amp; Image Labeling:</strong> Wrap AI-generated code blocks between <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### Begin AI Code ###</code> and <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### End AI Code ###</code>, and caption generated images (e.g., <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">[Image generated by XXX generator]</code>).
+
+</li>
+
+<li>
+
+<strong>Verification Rule:</strong> Uncited or unverified AI-generated content receives zero credit toward your final grade.
+
+</li>
+
+</ul>
+
+</div>
+
+</details>
+
+
+
+</div>
+
+
+
+<!-- Right Column: Clean Sidebar (4 Cols) -->
+
+<aside class="md:col-span-4 min-w-0 space-y-6">
+
+
+
+<!-- Logistics & Instructor -->
+
+<section id="course-info" class="content-box p-5 space-y-4 text-sm">
+
+<h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Course Info</h2>
+
+
+
+<div>
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Instructor</p>
+
+<p class="font-semibold text-coe-ink">Xiang Li</p>
+
+<p class="text-coe-slate mt-0.5">
+
+<a href="mailto:xili@coe.edu" class="underline text-coe-ink hover:text-coe-crimson">xili@coe.edu</a> &middot; Peterson Hall 141
+
+</p>
+
+<p class="text-xs text-coe-muted mt-1">
+
+Chair: Dr. Firdevs Duru (<a href="mailto:fduru@coe.edu" class="underline hover:text-coe-ink">fduru@coe.edu</a>)
+
+</p>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1.5">Lectures &middot; Peterson 115</p>
+
+<div class="space-y-1 text-coe-ink">
+
+<div class="flex justify-between">
+
+<span class="font-mono text-xs font-medium">ENR 145-01</span>
+
+<span class="text-coe-slate">MW 3:00 – 4:20 PM</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span class="font-mono text-xs font-medium">ENR 145-02</span>
+
+<span class="text-coe-slate">TR 11:00 AM – 12:20 PM</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Office Hours (Walk-In)</p>
+
+<p class="text-coe-slate">Mon 11:00 AM – 3:00 PM</p>
+
+<p class="text-coe-slate">Fri 1:00 PM – 3:00 PM</p>
+
+<p class="mt-2.5">
+
+<a href="https://calendar.app.google/mMhiNsSqtMrCNw287" target="_blank" rel="noopener noreferrer"
+
+class="inline-block font-medium text-coe-crimson hover:text-coe-crimsonDark underline underline-offset-4">
+
+Book an appointment ↗
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- Course Tools & References -->
+
+<section class="content-box p-5 space-y-4 text-sm">
+
+<h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Tools &amp; References</h2>
+
+
+
+<div>
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">General useful links</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google Colab (Python)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://gemini.google/students/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Gemini Pro for Students</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Desmos Graphing Calculator</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 1–2 &middot; Spreadsheets &amp; Numerical</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://support.microsoft.com/en-us/excel" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Microsoft Excel Help &amp; Training</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://support.google.com/docs/table/25273?hl=en" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google Sheets Function List</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/Base_Systems_Abacus/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Base Systems Interactive Abacus</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.youtube.com/watch?v=X8jsijhllIA" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Hamming Codes (3Blue1Brown)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/16x16_pixel_art_gen/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>16×16 Pixel Sprite Generator</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 3–4 &middot; Karel &amp; Python</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://codeinplace.stanford.edu/public/studenthome#welcome" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Stanford Code in Place (Karel)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/klotski-state-space-tutorial/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Klotski State-Space Tutorial</span><span class="ext">↗</span></a></li>
+
+<li><a href="slides/math_linear_algebra.ipynb" download class="sidebar-link"><span>Linear Algebra Notebook (.ipynb)</span><span class="ext">↓</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 5–6 &middot; Multiphysics &amp; ML</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://www.comsol.com/multiphysics" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>COMSOL Multiphysics Cyclopedia</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://umap-learn.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>UMAP Documentation</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Neural Networks (3Blue1Brown)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google ML Crash Course</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+</aside>
+
+
+
+</div>
+
+</main>
+
+
+
+<!-- Minimal Footer -->
+
+<footer class="border-t border-coe-line bg-white mt-10">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-coe-muted">
+
+<p>&copy; 2027 Coe College &middot; Department of Physics &amp; Engineering Physics &middot; ENR 145</p>
+
+<a href="#top" class="text-coe-slate hover:text-coe-ink underline underline-offset-4">Back to top ↑</a>
+
+</div>
+
+</footer>
+
+
+
+<!-- Expand/Collapse all chapters & auto-open on quick-jump -->
+
+<script>
+
+(function () {
+
+const toggleBtn = document.getElementById('toggle-modules-btn');
+
+const modules = Array.from(document.querySelectorAll('.module-accordion'));
+
+
+
+function syncToggleLabel() {
+
+const anyOpen = modules.some((el) => el.open);
+
+toggleBtn.textContent = anyOpen ? 'Collapse all' : 'Expand all';
+
+}
+
+
+
+if (toggleBtn && modules.length) {
+
+toggleBtn.addEventListener('click', () => {
+
+const anyOpen = modules.some((el) => el.open);
+
+modules.forEach((el) => { el.open = !anyOpen; });
+
+syncToggleLabel();
+
+});
+
+
+
+modules.forEach((el) => el.addEventListener('toggle', syncToggleLabel));
+
+syncToggleLabel();
+
+}
+
+
+
+document.querySelectorAll('[data-open-target]').forEach((link) => {
+
+link.addEventListener('click', () => {
+
+const target = document.getElementById(link.getAttribute('data-open-target'));
+
+if (target && target.tagName === 'DETAILS') {
+
+target.open = true;
+
+syncToggleLabel();
+
+}
+
+});
+
+});
+
+})();
+
+</script>
+
+</body>
+
+
+
+</html>
+
+I have added the dual-theme switcher (Academic Light and CRT Terminal) directly into your updated index.html, keeping every single edit, section label, link, and layout detail from your pasted code intact (while also fixing a small duplicate <div class="section-body week-stack"> wrapper tag in Chapter 6 so the DOM stays valid).
+
+HTML icon
+index
+ HTML 
+What Was Added
+Top-Bar Theme Switcher (>_ Terminal / ☀ Light): Located right next to GitHub Repo ↗ in the top institutional bar; toggles data-theme="terminal" vs. data-theme="academic" on <html> and saves the visitor's choice in localStorage.
+
+Retro CRT Terminal Layer: Switches the page to obsidian green-phosphor (#39FF6E on #070B08) with amber (#FFB000) section headers and milestones, JetBrains Mono typography, subtle scanlines, a blinking block cursor (█) on the course title, and the ASCII engineering schematic in the header banner.
+
+GitHub Pages Ready: Runs purely on CSS custom properties and vanilla JavaScript with zero server-side dependencies.
+
+Toolbox 01
+
+GitHub Pages
+
+Vibe code your own site. did not align with the rest of teh Toolbox, how to solve this isuse on my code?
+
+In your original pasted code, Toolbox 01 was wrapped inside an extra, unclosed <div class="section-body week-stack"> right above a second <div class="section-body week-stack"> that held Toolboxes 02–04. Because <div class="section-body"> adds 1.25rem of left padding, Toolboxes 02–04 were indented twice (2.5rem total) while Toolbox 01 was only indented once (1.25rem).   
+index.html
+
+How to Fix It in Your Code
+Delete the redundant opening <div class="section-body week-stack"> directly below <summary> in #chapter-6 so all four Toolbox items share one single <div class="section-body week-stack"> container:
+
+HTML
+<!-- CHAPTER 6 -->
+<details id="chapter-6" class="syllabus-section module-accordion" open>
+    <summary>
+        <div class="flex items-baseline gap-2.5 min-w-0">
+            <span class="caret" aria-hidden="true">▸</span>
+            <span class="font-semibold text-base text-coe-ink">Digital Toolboxes &amp; Intro to Machine Learning</span>
+        </div>
+        <span class="font-mono text-xs text-coe-muted flex-shrink-0">...</span>
+    </summary>
+
+    <!-- Keep ONLY ONE section-body wrapper here -->
+    <div class="section-body week-stack">
+        <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+            <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 01</span>
+            <div class="flex-1 min-w-0">
+                <h3 class="text-[15px] font-semibold text-coe-ink">GitHub Pages</h3>
+                <p class="text-sm text-coe-slate mt-1">Vibe code your own site.</p>
+                <div class="res-list">
+                    <a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
+                    <span class="sep">&middot;</span>
+                    <a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
+                    <span class="sep">&middot;</span>
+                    <a href="assignments/ENR145_Assignment_03.pdf" target="_blank">GitHub Deliverable</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+            <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 02</span>
+            <!-- ... rest of Toolbox 02, 03, 04 ... -->
+        </div>
+    </div>
+</details>
+(Note: In the index_7.html file generated in the previous turn, that duplicate wrapper was already removed so all four toolboxes align vertically at the exact same left edge.)   
+index.html
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ENR 145 Computational Methods | Coe College</title>
+
+
+
+<!-- Fonts: Inter (body & headings), JetBrains Mono (course numbers & code) -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+
+rel="stylesheet">
+
+
+
+<!-- Tailwind CSS -->
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+fontFamily: {
+
+sans: ['"Inter"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+
+mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+
+},
+
+colors: {
+
+coe: {
+
+crimson: '#9E1B32',
+
+crimsonDark: '#7F1528',
+
+ink: '#111315',
+
+slate: '#374151',
+
+muted: '#6B7280',
+
+line: '#CBD5E1',
+
+paper: '#EEF1F5',
+
+}
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+
+
+<style>
+
+html {
+
+scroll-behavior: smooth;
+
+scroll-padding-top: 1.5rem;
+
+background-color: #E2E8F0;
+
+}
+
+
+
+body {
+
+background-color: #E2E8F0 !important;
+
+color: #111315;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+
+
+/* Distinct card containers with crisp border, left accent rule, and subtle elevation */
+
+.content-box {
+
+background-color: #FFFFFF;
+
+border: 1px solid #CBD5E1;
+
+border-radius: 0.5rem;
+
+box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+
+}
+
+
+
+/* Editorial accordion section with clear separation against page background */
+
+.syllabus-section {
+
+background-color: #FFFFFF;
+
+border: 1px solid #CBD5E1;
+
+border-left: 3px solid #94A3B8;
+
+border-radius: 0.5rem;
+
+box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+
+overflow: hidden;
+
+transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+}
+
+
+
+.syllabus-section:hover {
+
+border-color: #94A3B8;
+
+box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+
+}
+
+
+
+.syllabus-section[open] {
+
+border-left-color: #9E1B32;
+
+}
+
+
+
+.syllabus-section > summary {
+
+cursor: pointer;
+
+display: flex;
+
+align-items: baseline;
+
+justify-content: space-between;
+
+gap: 1rem;
+
+list-style: none;
+
+padding: 1rem 1.25rem;
+
+background-color: #F8FAFC;
+
+user-select: none;
+
+transition: background-color 0.12s ease;
+
+}
+
+
+
+.syllabus-section > summary:hover {
+
+background-color: #F1F5F9;
+
+}
+
+
+
+.syllabus-section > summary::-webkit-details-marker {
+
+display: none;
+
+}
+
+
+
+.syllabus-section > summary:focus-visible {
+
+outline: 2px solid #9E1B32;
+
+outline-offset: -2px;
+
+}
+
+
+
+.caret {
+
+display: inline-block;
+
+width: 0.9rem;
+
+font-size: 0.75rem;
+
+color: #475569;
+
+transition: transform 0.15s ease;
+
+}
+
+
+
+.syllabus-section[open] > summary .caret {
+
+transform: rotate(90deg);
+
+color: #9E1B32;
+
+}
+
+
+
+.syllabus-section[open] > summary {
+
+background-color: #FFFFFF;
+
+border-bottom: 1px solid #E2E8F0;
+
+}
+
+
+
+.section-body {
+
+padding: 1.15rem 1.25rem 1.3rem;
+
+background-color: #FFFFFF;
+
+}
+
+
+
+/* Hairline dividers between weeks */
+
+.week-stack > .week-item + .week-item {
+
+border-top: 1px solid #E2E8F0;
+
+padding-top: 1rem;
+
+margin-top: 1rem;
+
+}
+
+
+
+/* High-contrast inline resource links separated by middle dots */
+
+.res-list {
+
+display: flex;
+
+flex-wrap: wrap;
+
+align-items: center;
+
+gap: 0.25rem 0.5rem;
+
+margin-top: 0.45rem;
+
+font-size: 0.875rem;
+
+line-height: 1.5;
+
+}
+
+
+
+.res-list a {
+
+color: #111315;
+
+font-weight: 500;
+
+text-decoration: underline;
+
+text-decoration-color: #94A3B8;
+
+text-underline-offset: 3px;
+
+transition: color 0.12s ease, text-decoration-color 0.12s ease;
+
+}
+
+
+
+.res-list a:hover {
+
+color: #9E1B32;
+
+text-decoration-color: #9E1B32;
+
+}
+
+
+
+.res-list .sep {
+
+color: #CBD5E1;
+
+user-select: none;
+
+}
+
+
+
+.res-soon {
+
+color: #6B7280;
+
+font-weight: 400;
+
+}
+
+
+
+/* Sub-navigation chapter links */
+
+.nav-jump {
+
+display: inline-block;
+
+padding: 0.65rem 0.65rem;
+
+font-size: 0.84rem;
+
+font-weight: 500;
+
+color: #374151;
+
+border-bottom: 2px solid transparent;
+
+white-space: nowrap;
+
+transition: color 0.12s ease, border-color 0.12s ease;
+
+}
+
+
+
+.nav-jump:hover {
+
+color: #111315;
+
+border-bottom-color: #9E1B32;
+
+}
+
+
+
+/* Sidebar clean text links */
+
+.sidebar-link {
+
+display: flex;
+
+align-items: baseline;
+
+justify-content: space-between;
+
+gap: 0.5rem;
+
+padding: 0.25rem 0;
+
+font-size: 0.875rem;
+
+color: #1F2937;
+
+text-decoration: none;
+
+}
+
+
+
+.sidebar-link:hover span:first-child {
+
+color: #9E1B32;
+
+text-decoration: underline;
+
+text-underline-offset: 3px;
+
+}
+
+
+
+.sidebar-link .ext {
+
+font-size: 0.75rem;
+
+color: #64748B;
+
+flex-shrink: 0;
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+html {
+
+scroll-behavior: auto;
+
+}
+
+.caret {
+
+transition: none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+
+<body id="top" class="font-sans text-coe-ink min-h-screen flex flex-col">
+
+
+
+<!-- Top Institutional Rule & Bar -->
+
+<div class="border-t-[3px] border-coe-crimson bg-white border-b border-coe-line">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4 text-sm">
+
+<div class="flex items-center gap-2.5 min-w-0">
+
+<img src="webdev/Coe_logo.jpeg" alt="Coe College"
+
+class="h-6 w-6 object-contain rounded-sm flex-shrink-0"
+
+onerror="this.style.display='none';">
+
+<span class="font-semibold text-coe-ink tracking-tight">Coe College</span>
+
+<span class="text-gray-300 hidden sm:inline">/</span>
+
+<span class="text-coe-slate hidden sm:inline truncate">Department of Physics | Engineering Physics</span>
+
+</div>
+
+
+
+<div class="flex items-center gap-5 flex-shrink-0 text-xs sm:text-sm">
+
+<a href="slides/ENR145_2027Spring_Syllabus.pdf" target="_blank" rel="noopener noreferrer"
+
+class="text-coe-slate hover:text-coe-ink">Syllabus ↗</a>
+
+<a href="https://github.com/xlicoe/ENR145/" target="_blank" rel="noopener noreferrer"
+
+class="text-coe-slate hover:text-coe-ink">GitHub Repo ↗</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Clean Editorial Course Header -->
+
+<header class="bg-white border-b border-coe-line">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+<p class="font-mono text-xs sm:text-sm text-coe-slate mb-2">
+
+ENR 145 &middot; Spring 2027 (Jan 13 – May 6) &middot; Peterson 115
+
+</p>
+
+<h1 class="text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-coe-ink tracking-tight leading-tight max-w-3xl">
+
+Computational Methods for Physicists &amp; Engineers
+
+</h1>
+
+
+
+<!-- Primary Actions -->
+
+<div class="flex flex-wrap items-center gap-3 mt-6">
+
+<a href="https://coewinmoodle.coe.edu/moodle/course/section.php?id=73749" target="_blank"
+
+rel="noopener noreferrer"
+
+class="inline-flex items-center gap-2 bg-coe-crimson hover:bg-coe-crimsonDark text-white font-medium px-4 py-2 rounded transition-colors">
+
+Assignment Submission Portal ↗
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- Simple Horizontal Jump Bar -->
+
+<nav aria-label="Jump to section" class="bg-slate-50 border-b border-coe-line shadow-sm">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-x-1">
+
+<span
+
+class="font-mono text-[10px] font-semibold uppercase tracking-widest text-gray-400 mr-2 py-2.5">Navbar:</span>
+
+<a href="#chapter-1" class="nav-jump" data-open-target="chapter-1">1. Spreadsheets</a>
+
+<a href="#chapter-2" class="nav-jump" data-open-target="chapter-2">2. Numerical Methods</a>
+
+<a href="#chapter-3" class="nav-jump" data-open-target="chapter-3">3. Karel the Robot</a>
+
+<a href="#chapter-4" class="nav-jump" data-open-target="chapter-4">4. Python &amp; NumPy</a>
+
+<a href="#chapter-5" class="nav-jump" data-open-target="chapter-5">5. COMSOL</a>
+
+<a href="#chapter-6" class="nav-jump" data-open-target="chapter-6">6. Digital toolboxes</a>
+
+<a href="#grading" class="nav-jump" data-open-target="grading">Policies &amp; Grading</a>
+
+</div>
+
+</nav>
+
+
+
+<!-- Main Two-Column Content -->
+
+<main class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
+
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+
+
+
+<!-- Left Column: Syllabus Overview, Schedule & Policies (8 Cols) -->
+
+<div class="md:col-span-8 min-w-0 space-y-6">
+
+
+
+<!-- Concise Course Overview (Collapsible) -->
+
+<details id="overview" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Course Overview</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">README</span>
+
+</summary>
+
+<div class="section-body space-y-3 text-[15px] text-coe-slate leading-relaxed">
+
+<p>
+
+Modern physicists and engineers rely on computation to model, test, and interpret complex physical systems. ENR 145 emphasizes engineering application, mathematical intuition, and problem-solving using practical tools—from spreadsheets and vectorized Python/NumPy to finite element simulation (COMSOL) and introductory machine learning workflows.
+
+</p>
+
+<p>
+
+Throughout the term, you will also tryout practical digital workflows—including Google Colab notebooks, a personal GitHub Pages site, clear technical slide decks, and a scaffolded multiphysics simulation project.
+
+</p>
+
+</div>
+
+</details>
+
+
+
+<!-- Schedule Header & Collapse Toggle -->
+
+<div class="flex items-center justify-between pt-2">
+
+<h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Schedule <span class="font-normal text-sm text-coe-muted">(15 Weeks)</span></h2>
+
+<button type="button" id="toggle-modules-btn"
+
+class="text-xs font-medium text-coe-slate hover:text-coe-ink bg-white border border-coe-line rounded px-2.5 py-1 shadow-sm">
+
+Collapse all
+
+</button>
+
+</div>
+
+
+
+<!-- CHAPTER 1 -->
+
+<details id="chapter-1" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP1. Warm-up to Spreadsheets</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Week 1-2</span>
+
+</summary>
+
+
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">1.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Number crunching in spreadsheets</h3>
+
+<div class="res-list">
+
+<a href="Prelabs/Google_sheets_ref.pdf" target="_blank">Google Sheets Helper</a>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Spreadsheet Workbook (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Assignment #1 (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 2 -->
+
+<details id="chapter-2" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP2. Pre-Computational: Numerical Methods</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 2–3</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Binary, Hexadecimal &amp; Digital Color Encoding
+
+<!-- <span class="font-normal text-xs text-coe-crimson ml-1.5">— In-Class Tech Demo</span>-->
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: RGB and Hex digital color-code conversion.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP1v2.pdf" target="_blank">Slides #1</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_01.pdf" target="_blank">Prelab #1</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_01.5.pdf" target="_blank">Prelab #1.5</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_01.pdf" target="_blank">RGB/Hex Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">2.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Boolean Logic &amp; Extended Hamming (16,11) Error Correction</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: Hand calculation of extended Hamming (16,11) encoding &amp; error correction.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP2v1.pdf" target="_blank">Slides #2</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_02.pdf" target="_blank">Prelab #2</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/ENR145_Prelabs_03.pdf" target="_blank">Prelab #3</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_02.pdf" target="_blank">Hamming (16,11) Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 3 -->
+
+<details id="chapter-3" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP3. Coding Basics: Karel the Robot</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 4–5</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.1) </span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Sequential Logic, Parameterized Functions &amp; Iteration</h3>
+
+
+<div class="res-list">
+
+<a href="https://codeinplace.stanford.edu/public/studenthome#welcome" target="_blank" rel="noopener noreferrer">Stanford Code in Place ↗</a>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Karel Practice Set (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">3.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Decomposition, Step-Wise Refinement &amp; Maze Runner
+
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Deliverable: Program an autonomous grid maze solver.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">Maze Runner Deliverable (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 4 -->
+
+<details id="chapter-4" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP4. Intro to Python &amp; Google Colab</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 6–8</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<p class="text-xs text-coe-muted pb-1">
+
+Note: Right click the <code class="font-mono text-coe-ink">.ipynb</code> link and chose to "save as" to download the notebook files. Open them in <a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="underline text-coe-ink hover:text-coe-crimson">Google Colab</a>.
+
+</p>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Vanilla Python &amp; NumPy Linear Algebra</h3>
+
+<p class="text-sm text-coe-slate mt-1">Transitioning from nested loops to NumPy matrix arrays.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP3v2.pdf" target="_blank">Slides #3</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_EP4v2.pdf" target="_blank">Slides #4</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/hamming_python_101_class.ipynb" download>Hamming Python 101 (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/traffic_control_201b_class.ipynb" download>Traffic Control 201 (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_04.pdf" target="_blank">Assignment #4</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+NumPy Bitwise Ops, Broadcasting
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Shapes, reshaping, broadcasting, parity verification, plus Digital Toolbox session on building &amp; deploying a GitHub Pages site.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP6v1.pdf" target="_blank">Slides #6</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/Hamming_numpy_test_updated.ipynb" download>Hamming NumPy (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/More_numpy_stuff_class.ipynb" download>More NumPy Stuff (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_03.pdf" target="_blank">GitHub Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">4.3)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Scientific Plotting and Curve Fitting </h3>
+
+<p class="text-sm text-coe-slate mt-1">Curve fitting, package installation, heatmaps; Deliverable: Implementing an automated Hamming (256,248) encoder/decoder.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP7v1.pdf" target="_blank">Slides #7</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/Visual_in_python.pdf" target="_blank">Visuals in Python</a>
+
+<span class="sep">&middot;</span>
+
+<a href="Prelabs/curve_fitting_speedrun.ipynb" download>Curve Fitting Speedrun (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/Heat_map_code_for_class.ipynb" download>Example Heatmap (.ipynb)</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_05.pdf" target="_blank">Hamming (256,248) Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 5 -->
+
+<details id="chapter-5" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">EP5. COMSOL Multiphysics </span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">Weeks 9–15</span>
+
+</summary>
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.1)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+FEA &amp; CFD Crash Course + COMSOL Workflow
+
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Walkthrough</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP8v1.pdf" target="_blank">Slides #8</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_06.pdf" target="_blank">Assignment #6</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-ink sm:w-16 flex-shrink-0">5.2)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Solid Mechanics &amp; Heat Transfer Workshop</h3>
+
+<p class="text-sm text-coe-slate mt-1">Hands-on structural &amp; thermal modeling.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP9v1.pdf" target="_blank">Slides #9</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_EP10v1.pdf" target="_blank">Slides #10</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_07.pdf" target="_blank">Assignment #7</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_08.pdf" target="_blank">Assignment #8</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.3)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Multiphysics Coupling
+
+<span class="font-normal text-xs text-coe-crimson ml-1.5">— Technical Report Due</span>
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Decompose and iteratively build a multiphysics simulation.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_EP11v1.pdf" target="_blank">Slides #11</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_09.pdf" target="_blank">Assignment #9</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_10.pdf" target="_blank">Coupled Multiphysics Report</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">5.4)</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">
+
+Scaffolded COMSOL Simulation Project
+
+<span class="font-normal text-xs text-coe-crimson ml-1.5">— Simulation Proposal Due</span>
+
+</h3>
+
+<p class="text-sm text-coe-slate mt-1">Define governing physics, boundary conditions, and domain-coupling architecture for your scaffolded COMSOL project.</p>
+
+<div class="res-list">
+
+<a href="slides/ENR145_final_project_proposal_temp.pdf" target="_blank">Simulation Proposal Template</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+</div>
+
+</details>
+
+
+
+<!-- CHAPTER 6 -->
+
+<details id="chapter-6" class="syllabus-section module-accordion" open>
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Digital Toolboxes &amp; Intro to Machine Learning</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted flex-shrink-0">...</span>
+
+</summary>
+
+
+<div class="section-body week-stack">
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 01</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">GitHub Pages</h3>
+
+<p class="text-sm text-coe-slate mt-1">GitHub 101 and build your own site.</p>
+
+<div class="res-list">
+
+<span class="sep">&middot;</span>
+
+<a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
+
+<span class="sep">&middot;</span>
+
+<a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
+
+<span class="sep">&middot;</span>
+
+<a href="assignments/ENR145_Assignment_03.pdf" target="_blank">GitHub Deliverable</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 02</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">UMAP Visualization</h3>
+
+<p class="text-sm text-coe-slate mt-1">Advanced dimensionality reduction (UMAP).</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">UMAP &amp; ML Colab Notebook (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 03</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">ML Foundationss</h3>
+
+<p class="text-sm text-coe-slate mt-1">Conceptual foundations of machine learning.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">UMAP &amp; ML Colab Notebook (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">ML &amp; AI Workflow Assignment (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+
+<span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 04</span>
+
+<div class="flex-1 min-w-0">
+
+<h3 class="text-[15px] font-semibold text-coe-ink">Responsible AI</h3>
+
+<p class="text-sm text-coe-slate mt-1">Using AI tools to generate boilerplate code, debug, and documenting.</p>
+
+<div class="res-list">
+
+<span class="res-soon">Slides (forthcoming)</span>
+
+<span class="sep">&middot;</span>
+
+<span class="res-soon">ML &amp; AI Workflow Assignment (forthcoming)</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</details>
+
+
+
+<!-- POLICIES & GRADING -->
+
+<div class="pt-3">
+
+<h2 class="text-lg font-bold text-coe-ink tracking-tight">Course Policies &amp; Grading</h2>
+
+</div>
+
+
+
+<!-- Mastery Grading & Tokens -->
+
+<details id="grading" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Mastery Grading: The Learning Loop &amp; Tokens</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">...</span>
+
+</summary>
+
+<div class="section-body space-y-5 text-sm text-coe-slate leading-relaxed">
+
+<div>
+
+<h3 class="font-semibold text-coe-ink mb-1.5">Three-Tier Evaluation Scale (No Partial Credit)</h3>
+
+<p>
+
+Engineering design is iterative. Every submission is evaluated as <strong class="text-coe-ink">0 (Retry)</strong>, <strong class="text-coe-ink">1 (Success)</strong>, or <strong class="text-coe-ink">Exemplary (+1 bonus point)</strong>. Preferred submission format is a PDF export of Microsoft PowerPoint or Google Slides via Moodle; legible handwritten notes are accepted for standard credit but are ineligible for <em>Exemplary</em> marks.
+
+</p>
+
+</div>
+
+
+
+<div class="overflow-x-auto border border-coe-line rounded">
+
+<table class="w-full text-left border-collapse text-sm">
+
+<thead>
+
+<tr class="bg-slate-50 border-b border-coe-line text-xs font-semibold text-coe-ink">
+
+<th class="py-2.5 px-3.5">Final Grade</th>
+
+<th class="py-2.5 px-3.5">Assignments (16)</th>
+
+<th class="py-2.5 px-3.5">Pop-Quizzes (20)</th>
+
+<th class="py-2.5 px-3.5">Presentations &amp; Demos (5)</th>
+
+</tr>
+
+</thead>
+
+<tbody class="divide-y divide-slate-200 text-coe-ink">
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">A</td>
+
+<td class="py-2 px-3.5">&ge; 12</td>
+
+<td class="py-2 px-3.5">&ge; 15</td>
+
+<td class="py-2 px-3.5">&ge; 3</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">B</td>
+
+<td class="py-2 px-3.5">&ge; 10</td>
+
+<td class="py-2 px-3.5">&ge; 12</td>
+
+<td class="py-2 px-3.5">&ge; 2</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">C</td>
+
+<td class="py-2 px-3.5">&ge; 8</td>
+
+<td class="py-2 px-3.5">&ge; 10</td>
+
+<td class="py-2 px-3.5">&ge; 1</td>
+
+</tr>
+
+<tr>
+
+<td class="py-2 px-3.5 font-semibold">D</td>
+
+<td class="py-2 px-3.5">&ge; 5</td>
+
+<td class="py-2 px-3.5">&ge; 6</td>
+
+<td class="py-2 px-3.5">0</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+<p>
+
+<strong class="text-coe-ink">F Grades &amp; Plus/Minus (+/-) Modifiers:</strong> A grade of <strong class="text-coe-ink">F</strong> is assigned if the minimum criteria for a D are not met. Satisfying all criteria for a base grade while sitting 1 point short of the next higher grade in a single category earns a <strong class="text-coe-ink">(+)</strong> modifier (e.g., B+). Falling 1 point short in a single category for a target tier without an <em>Exemplary</em> bonus point to cover it may earn a <strong class="text-coe-ink">(&minus;)</strong> modifier (e.g., B-) at the instructor&rsquo;s discretion.
+
+</p>
+
+
+
+<div class="pt-4 border-t border-coe-line">
+
+<h3 class="font-semibold text-coe-ink mb-1.5">Revisions &amp; Token Policy</h3>
+
+<p>
+
+Every assignment receiving a <strong class="text-coe-ink">Retry (0)</strong> includes one free revision attempt submitted within <strong class="text-coe-ink">7 days</strong> of feedback. You start the semester with <strong class="text-coe-ink">5 tokens</strong>; spending <strong class="text-coe-ink">1 token</strong> grants either a <strong class="text-coe-ink">36-hour deadline extension</strong> on any homework or report, or an additional revision attempt beyond the first free retry.
+
+</p>
+
+</div>
+
+</div>
+
+</details>
+
+
+
+<!-- AI Policy -->
+
+<details id="ai-policy" class="syllabus-section">
+
+<summary>
+
+<div class="flex items-baseline gap-2.5 min-w-0">
+
+<span class="caret" aria-hidden="true">▸</span>
+
+<span class="font-semibold text-base text-coe-ink">Generative AI Policy: Roller Skates, Not Crutches</span>
+
+</div>
+
+<span class="font-mono text-xs text-coe-muted hidden sm:inline">...</span>
+
+</summary>
+
+<div class="section-body space-y-3 text-sm text-coe-slate leading-relaxed">
+
+<p>
+
+AI tools (ChatGPT, Gemini, Copilot) are permitted to explain error messages, generate boilerplate code, or brainstorm ideas—never to replace independent thought. Copy-pasting code you do not understand or cannot explain is prohibited.
+
+</p>
+
+<ul class="list-disc pl-5 space-y-2 text-coe-ink">
+
+<li>
+
+<strong>Mandatory AI Appendix:</strong> Append an &ldquo;AI Appendix&rdquo; to any assignment where generative AI was used, including a <strong>Prompt Log</strong> of the specific prompts entered.
+
+</li>
+
+<li>
+
+<strong>Code &amp; Image Labeling:</strong> Wrap AI-generated code blocks between <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### Begin AI Code ###</code> and <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">### End AI Code ###</code>, and caption generated images (e.g., <code class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded">[Image generated by XXX generator]</code>).
+
+</li>
+
+<li>
+
+<strong>Verification Rule:</strong> Uncited or unverified AI-generated content receives zero credit toward your final grade.
+
+</li>
+
+</ul>
+
+</div>
+
+</details>
+
+
+
+</div>
+
+
+
+<!-- Right Column: Clean Sidebar (4 Cols) -->
+
+<aside class="md:col-span-4 min-w-0 space-y-6">
+
+
+
+<!-- Logistics & Instructor -->
+
+<section id="course-info" class="content-box p-5 space-y-4 text-sm">
+
+<h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Course Info</h2>
+
+
+
+<div>
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Instructor</p>
+
+<p class="font-semibold text-coe-ink">Xiang Li</p>
+
+<p class="text-coe-slate mt-0.5">
+
+<a href="mailto:xili@coe.edu" class="underline text-coe-ink hover:text-coe-crimson">xili@coe.edu</a> &middot; Peterson Hall 141
+
+</p>
+
+<p class="text-xs text-coe-muted mt-1">
+
+Chair: Dr. Firdevs Duru (<a href="mailto:fduru@coe.edu" class="underline hover:text-coe-ink">fduru@coe.edu</a>)
+
+</p>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1.5">Lectures &middot; Peterson 115</p>
+
+<div class="space-y-1 text-coe-ink">
+
+<div class="flex justify-between">
+
+<span class="font-mono text-xs font-medium">ENR 145-01</span>
+
+<span class="text-coe-slate">MW 3:00 – 4:20 PM</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span class="font-mono text-xs font-medium">ENR 145-02</span>
+
+<span class="text-coe-slate">TR 11:00 AM – 12:20 PM</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Office Hours (Walk-In)</p>
+
+<p class="text-coe-slate">Mon 11:00 AM – 3:00 PM</p>
+
+<p class="text-coe-slate">Fri 1:00 PM – 3:00 PM</p>
+
+<p class="mt-2.5">
+
+<a href="https://calendar.app.google/mMhiNsSqtMrCNw287" target="_blank" rel="noopener noreferrer"
+
+class="inline-block font-medium text-coe-crimson hover:text-coe-crimsonDark underline underline-offset-4">
+
+Book an appointment ↗
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- Course Tools & References -->
+
+<section class="content-box p-5 space-y-4 text-sm">
+
+<h2 class="text-base font-semibold text-coe-ink border-b border-slate-200 pb-2.5">Tools &amp; References</h2>
+
+
+
+<div>
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">General useful links</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google Colab (Python)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://gemini.google/students/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Gemini Pro for Students</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Desmos Graphing Calculator</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 1–2 &middot; Spreadsheets &amp; Numerical</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://support.microsoft.com/en-us/excel" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Microsoft Excel Help &amp; Training</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://support.google.com/docs/table/25273?hl=en" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google Sheets Function List</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/Base_Systems_Abacus/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Base Systems Interactive Abacus</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.youtube.com/watch?v=X8jsijhllIA" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Hamming Codes (3Blue1Brown)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/16x16_pixel_art_gen/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>16×16 Pixel Sprite Generator</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 3–4 &middot; Karel &amp; Python</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://codeinplace.stanford.edu/public/studenthome#welcome" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Stanford Code in Place (Karel)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://xlicoe.github.io/klotski-state-space-tutorial/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Klotski State-Space Tutorial</span><span class="ext">↗</span></a></li>
+
+<li><a href="slides/math_linear_algebra.ipynb" download class="sidebar-link"><span>Linear Algebra Notebook (.ipynb)</span><span class="ext">↓</span></a></li>
+
+</ul>
+
+</div>
+
+
+
+<div class="border-t border-slate-200 pt-3.5">
+
+<p class="text-xs font-medium text-coe-muted uppercase tracking-wide mb-1">Ch 5–6 &middot; Multiphysics &amp; ML</p>
+
+<ul class="space-y-0.5">
+
+<li><a href="https://www.comsol.com/multiphysics" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>COMSOL Multiphysics Cyclopedia</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://umap-learn.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>UMAP Documentation</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Neural Networks (3Blue1Brown)</span><span class="ext">↗</span></a></li>
+
+<li><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>Google ML Crash Course</span><span class="ext">↗</span></a></li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+</aside>
+
+
+
+</div>
+
+</main>
+
+
+
+<!-- Minimal Footer -->
+
+<footer class="border-t border-coe-line bg-white mt-10">
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-coe-muted">
+
+<p>&copy; 2027 Coe College &middot; Department of Physics &amp; Engineering Physics &middot; ENR 145</p>
+
+<a href="#top" class="text-coe-slate hover:text-coe-ink underline underline-offset-4">Back to top ↑</a>
+
+</div>
+
+</footer>
+
+
+
+<!-- Expand/Collapse all chapters & auto-open on quick-jump -->
+
+<script>
+
+(function () {
+
+const toggleBtn = document.getElementById('toggle-modules-btn');
+
+const modules = Array.from(document.querySelectorAll('.module-accordion'));
+
+
+
+function syncToggleLabel() {
+
+const anyOpen = modules.some((el) => el.open);
+
+toggleBtn.textContent = anyOpen ? 'Collapse all' : 'Expand all';
+
+}
+
+
+
+if (toggleBtn && modules.length) {
+
+toggleBtn.addEventListener('click', () => {
+
+const anyOpen = modules.some((el) => el.open);
+
+modules.forEach((el) => { el.open = !anyOpen; });
+
+syncToggleLabel();
+
+});
+
+
+
+modules.forEach((el) => el.addEventListener('toggle', syncToggleLabel));
+
+syncToggleLabel();
+
+}
+
+
+
+document.querySelectorAll('[data-open-target]').forEach((link) => {
+
+link.addEventListener('click', () => {
+
+const target = document.getElementById(link.getAttribute('data-open-target'));
+
+if (target && target.tagName === 'DETAILS') {
+
+target.open = true;
+
+syncToggleLabel();
+
+}
+
+});
+
+});
+
+})();
+
+</script>
+
+</body>
+
+
+
+</html>
+
+I have updated your latest index.html with the dual-theme switcher (Academic Light and Retro CRT Terminal) while preserving all of your recent text edits and fixing the Toolbox 01 alignment in Chapter 6.
+
+HTML icon
+index
+ HTML 
+Summary of Changes
+Dual-Theme Switcher (>_ Terminal / ☀ Light): Added the theme toggle button in the top bar next to GitHub Repo ↗, backed by localStorage persistence (enr145_theme) and CSS custom properties (data-theme="academic" vs. data-theme="terminal").
+
+Header Artwork Per Theme: Displays the subtle triangulated geometric mesh on the right side of the white header card in Academic Light mode and swaps to the ASCII schematic + blinking block cursor (█) in CRT Terminal mode.
+
+Chapter 6 Alignment: Removed the extra <div class="section-body week-stack"> wrapper so Toolbox 01 (GitHub Pages) aligns cleanly with Toolboxes 02–04, and removed the stray leading · before GitHub Page Slides.
+
+(Minor optional note: In Toolbox 03, ML Foundationss has a double s if you want to trim it to ML Foundations before pushing to GitHub.)
+
+
+
+
+
+
+
+Gemini is AI and can make mistakes.
+
+Analyzing
+<!DOCTYPE html>
+<html lang="en" data-theme="academic">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ENR 145 Computational Methods | Coe College</title>
 
-    <!-- Fonts: Inter (body & headings), JetBrains Mono (course numbers & code) -->
+    <!-- Fonts: Inter (body & headings), JetBrains Mono (course numbers, code & terminal mode) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
         rel="stylesheet">
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('enr145_theme');
+                if (saved === 'terminal' || saved === 'academic') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -40,44 +3891,173 @@
     </script>
 
     <style>
+        :root,
+        html[data-theme="academic"] {
+            --bg-page: #E2E8F0;
+            --bg-surface: #FFFFFF;
+            --bg-subtle: #F8FAFC;
+            --bg-hover: #F1F5F9;
+            --text-main: #111315;
+            --text-sub: #374151;
+            --text-muted: #6B7280;
+            --accent: #9E1B32;
+            --accent-hover: #7F1528;
+            --accent-fg: #FFFFFF;
+            --border-main: #CBD5E1;
+            --border-inner: #E2E8F0;
+            --border-left-closed: #94A3B8;
+            --border-left-open: #9E1B32;
+            --link-underline: #94A3B8;
+            --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            --card-shadow-hover: 0 3px 8px rgba(15, 23, 42, 0.08);
+            --radius: 0.5rem;
+        }
+
+        html[data-theme="terminal"] {
+            --bg-page: #070B08;
+            --bg-surface: #0C130E;
+            --bg-subtle: #101A13;
+            --bg-hover: #142419;
+            --text-main: #39FF6E;
+            --text-sub: #A6E3B7;
+            --text-muted: #5C946B;
+            --accent: #FFB000;
+            --accent-hover: #FFCA4B;
+            --accent-fg: #050806;
+            --border-main: #2B7A43;
+            --border-inner: #194727;
+            --border-left-closed: #1A8738;
+            --border-left-open: #39FF6E;
+            --link-underline: #2B7A43;
+            --card-shadow: none;
+            --card-shadow-hover: 0 0 12px rgba(57, 255, 110, 0.14);
+            --radius: 0px;
+        }
+
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 1.5rem;
-            background-color: #E2E8F0;
+            background-color: var(--bg-page);
         }
 
         body {
-            background-color: #E2E8F0 !important;
-            color: #111315;
+            background-color: var(--bg-page) !important;
+            color: var(--text-main) !important;
             -webkit-font-smoothing: antialiased;
+            transition: background-color 0.18s ease, color 0.18s ease;
+        }
+
+        html[data-theme="terminal"] body {
+            font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace !important;
+            font-size: 14px;
+        }
+
+        /* Subtle CRT scanline overlay in terminal mode */
+        html[data-theme="terminal"] body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            background: repeating-linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0) 0px,
+                rgba(0, 0, 0, 0) 2px,
+                rgba(0, 0, 0, 0.15) 3px,
+                rgba(0, 0, 0, 0.15) 4px
+            );
+        }
+
+        /* Theme overrides for Tailwind utility surfaces & text */
+        html[data-theme="terminal"] .bg-white {
+            background-color: var(--bg-surface) !important;
+        }
+
+        html[data-theme="terminal"] .bg-slate-50 {
+            background-color: var(--bg-subtle) !important;
+        }
+
+        html[data-theme="terminal"] .border-coe-line,
+        html[data-theme="terminal"] .border-slate-200,
+        html[data-theme="terminal"] .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+            border-color: var(--border-main) !important;
+        }
+
+        html[data-theme="terminal"] .border-coe-crimson {
+            border-color: #27C953 !important;
+        }
+
+        html[data-theme="terminal"] .text-coe-ink {
+            color: var(--text-main) !important;
+        }
+
+        html[data-theme="terminal"] .text-coe-slate {
+            color: var(--text-sub) !important;
+        }
+
+        html[data-theme="terminal"] .text-coe-muted,
+        html[data-theme="terminal"] .text-gray-400,
+        html[data-theme="terminal"] .text-gray-300 {
+            color: var(--text-muted) !important;
+        }
+
+        html[data-theme="terminal"] .text-coe-crimson {
+            color: var(--accent) !important;
+        }
+
+        html[data-theme="terminal"] .bg-coe-crimson {
+            background-color: #39FF6E !important;
+            color: #050806 !important;
+            border-radius: 0 !important;
+            font-weight: 700;
+            box-shadow: 0 0 8px rgba(57, 255, 110, 0.22);
+        }
+
+        html[data-theme="terminal"] .bg-coe-crimson:hover {
+            background-color: #FFB000 !important;
+            color: #050806 !important;
+        }
+
+        html[data-theme="terminal"] h1 {
+            text-shadow: 0 0 8px rgba(57, 255, 110, 0.25);
+        }
+
+        html[data-theme="terminal"] h2 {
+            color: var(--accent) !important;
+        }
+
+        html[data-theme="terminal"] code {
+            background-color: #060907 !important;
+            border: 1px solid var(--border-inner);
+            color: var(--accent) !important;
         }
 
         /* Distinct card containers with crisp border, left accent rule, and subtle elevation */
         .content-box {
-            background-color: #FFFFFF;
-            border: 1px solid #CBD5E1;
-            border-radius: 0.5rem;
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-main);
+            border-radius: var(--radius);
+            box-shadow: var(--card-shadow);
         }
 
         /* Editorial accordion section with clear separation against page background */
         .syllabus-section {
-            background-color: #FFFFFF;
-            border: 1px solid #CBD5E1;
-            border-left: 3px solid #94A3B8;
-            border-radius: 0.5rem;
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-main);
+            border-left: 3px solid var(--border-left-closed);
+            border-radius: var(--radius);
+            box-shadow: var(--card-shadow);
             overflow: hidden;
             transition: border-color 0.15s ease, box-shadow 0.15s ease;
         }
 
         .syllabus-section:hover {
-            border-color: #94A3B8;
-            box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+            border-color: var(--border-left-closed);
+            box-shadow: var(--card-shadow-hover);
         }
 
         .syllabus-section[open] {
-            border-left-color: #9E1B32;
+            border-left-color: var(--border-left-open);
         }
 
         .syllabus-section > summary {
@@ -88,13 +4068,13 @@
             gap: 1rem;
             list-style: none;
             padding: 1rem 1.25rem;
-            background-color: #F8FAFC;
+            background-color: var(--bg-subtle);
             user-select: none;
             transition: background-color 0.12s ease;
         }
 
         .syllabus-section > summary:hover {
-            background-color: #F1F5F9;
+            background-color: var(--bg-hover);
         }
 
         .syllabus-section > summary::-webkit-details-marker {
@@ -102,7 +4082,7 @@
         }
 
         .syllabus-section > summary:focus-visible {
-            outline: 2px solid #9E1B32;
+            outline: 2px solid var(--accent);
             outline-offset: -2px;
         }
 
@@ -110,30 +4090,42 @@
             display: inline-block;
             width: 0.9rem;
             font-size: 0.75rem;
-            color: #475569;
+            color: var(--text-muted);
             transition: transform 0.15s ease;
+        }
+
+        html[data-theme="terminal"] .caret {
+            color: var(--accent);
         }
 
         .syllabus-section[open] > summary .caret {
             transform: rotate(90deg);
-            color: #9E1B32;
+            color: var(--accent);
         }
 
         .syllabus-section[open] > summary {
-            background-color: #FFFFFF;
-            border-bottom: 1px solid #E2E8F0;
+            background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-inner);
+        }
+
+        html[data-theme="terminal"] .syllabus-section[open] > summary {
+            background-color: var(--bg-subtle);
         }
 
         .section-body {
             padding: 1.15rem 1.25rem 1.3rem;
-            background-color: #FFFFFF;
+            background-color: var(--bg-surface);
         }
 
         /* Hairline dividers between weeks */
         .week-stack > .week-item + .week-item {
-            border-top: 1px solid #E2E8F0;
+            border-top: 1px solid var(--border-inner);
             padding-top: 1rem;
             margin-top: 1rem;
+        }
+
+        html[data-theme="terminal"] .week-stack > .week-item + .week-item {
+            border-top-style: dashed;
         }
 
         /* High-contrast inline resource links separated by middle dots */
@@ -148,26 +4140,26 @@
         }
 
         .res-list a {
-            color: #111315;
+            color: var(--text-main);
             font-weight: 500;
             text-decoration: underline;
-            text-decoration-color: #94A3B8;
+            text-decoration-color: var(--link-underline);
             text-underline-offset: 3px;
             transition: color 0.12s ease, text-decoration-color 0.12s ease;
         }
 
         .res-list a:hover {
-            color: #9E1B32;
-            text-decoration-color: #9E1B32;
+            color: var(--accent);
+            text-decoration-color: var(--accent);
         }
 
         .res-list .sep {
-            color: #CBD5E1;
+            color: var(--border-main);
             user-select: none;
         }
 
         .res-soon {
-            color: #6B7280;
+            color: var(--text-muted);
             font-weight: 400;
         }
 
@@ -177,15 +4169,15 @@
             padding: 0.65rem 0.65rem;
             font-size: 0.84rem;
             font-weight: 500;
-            color: #374151;
+            color: var(--text-sub);
             border-bottom: 2px solid transparent;
             white-space: nowrap;
             transition: color 0.12s ease, border-color 0.12s ease;
         }
 
         .nav-jump:hover {
-            color: #111315;
-            border-bottom-color: #9E1B32;
+            color: var(--text-main);
+            border-bottom-color: var(--accent);
         }
 
         /* Sidebar clean text links */
@@ -196,20 +4188,114 @@
             gap: 0.5rem;
             padding: 0.25rem 0;
             font-size: 0.875rem;
-            color: #1F2937;
+            color: var(--text-main);
             text-decoration: none;
         }
 
         .sidebar-link:hover span:first-child {
-            color: #9E1B32;
+            color: var(--accent);
             text-decoration: underline;
             text-underline-offset: 3px;
         }
 
         .sidebar-link .ext {
             font-size: 0.75rem;
-            color: #64748B;
+            color: var(--text-muted);
             flex-shrink: 0;
+        }
+
+        /* Theme switcher button */
+        .theme-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.25rem 0.6rem;
+            font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            background-color: var(--bg-subtle);
+            color: var(--text-main);
+            border: 1px solid var(--border-main);
+            border-radius: var(--radius);
+            transition: all 0.15s ease;
+        }
+
+        .theme-toggle-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background-color: var(--bg-hover);
+        }
+
+        /* Academic-only subtle geometric mesh */
+        .academic-mesh {
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: 68%;
+            pointer-events: none;
+        }
+
+        html[data-theme="terminal"] .academic-mesh {
+            display: none;
+        }
+
+        @media (max-width: 640px) {
+            .academic-mesh {
+                display: none;
+            }
+        }
+
+        /* Terminal-only header ASCII & blinking cursor */
+        .term-only {
+            display: none;
+        }
+
+        html[data-theme="terminal"] .term-only {
+            display: inline;
+        }
+
+        html[data-theme="terminal"] .term-ascii {
+            display: block;
+            position: absolute;
+            right: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-family: "JetBrains Mono", monospace;
+            font-size: 11px;
+            line-height: 1.25;
+            color: #1A8738;
+            opacity: 0.45;
+            pointer-events: none;
+            user-select: none;
+            white-space: pre;
+            text-align: right;
+        }
+
+        @media (max-width: 820px) {
+            html[data-theme="terminal"] .term-ascii {
+                display: none;
+            }
+        }
+
+        .cursor-block {
+            display: none;
+        }
+
+        html[data-theme="terminal"] .cursor-block {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background-color: #39FF6E;
+            vertical-align: -0.14em;
+            margin-left: 0.25rem;
+            animation: blink 1.05s steps(1, end) infinite;
+        }
+
+        @keyframes blink {
+            0%, 49% { opacity: 1; }
+            50%, 100% { opacity: 0; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -218,6 +4304,9 @@
             }
             .caret {
                 transition: none;
+            }
+            .cursor-block {
+                animation: none;
             }
         }
     </style>
@@ -237,23 +4326,116 @@
                 <span class="text-coe-slate hidden sm:inline truncate">Department of Physics | Engineering Physics</span>
             </div>
 
-            <div class="flex items-center gap-5 flex-shrink-0 text-xs sm:text-sm">
+            <div class="flex items-center gap-4 sm:gap-5 flex-shrink-0 text-xs sm:text-sm">
                 <a href="slides/ENR145_2027Spring_Syllabus.pdf" target="_blank" rel="noopener noreferrer"
                     class="text-coe-slate hover:text-coe-ink">Syllabus ↗</a> 
                 <a href="https://github.com/xlicoe/ENR145/" target="_blank" rel="noopener noreferrer"
-                    class="text-coe-slate hover:text-coe-ink">GitHub Repo ↗</a> 
+                    class="text-coe-slate hover:text-coe-ink">GitHub Repo ↗</a>
+                <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch theme">
+                    <span id="theme-icon">&gt;_</span>
+                    <span id="theme-label">Terminal</span>
+                </button>
             </div>
         </div>
     </div>
 
     <!-- Clean Editorial Course Header -->
-    <header class="bg-white border-b border-coe-line">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+    <header class="relative bg-white border-b border-coe-line overflow-hidden">
+        <!-- Academic Theme: Subtle Triangulated Geometric Mesh -->
+        <div class="academic-mesh" aria-hidden="true">
+            <svg width="100%" height="100%" viewBox="0 0 800 220" fill="none" preserveAspectRatio="xMaxYMid slice"
+                xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="meshFade" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="white" stop-opacity="0" />
+                        <stop offset="22%" stop-color="white" stop-opacity="0.2" />
+                        <stop offset="55%" stop-color="white" stop-opacity="0.95" />
+                        <stop offset="100%" stop-color="white" stop-opacity="1" />
+                    </linearGradient>
+                    <mask id="meshMask">
+                        <rect width="800" height="220" fill="url(#meshFade)" />
+                    </mask>
+                </defs>
+                <g mask="url(#meshMask)">
+                    <polygon points="339.4,-15.0 355.4,49.4 265.7,34.7" fill="#64748B" fill-opacity="0.061" />
+                    <polygon points="485.1,-15.0 488.3,26.5 400.0,51.3" fill="#9E1B32" fill-opacity="0.048" />
+                    <polygon points="485.1,-15.0 545.6,-15.0 488.3,26.5" fill="#9E1B32" fill-opacity="0.072" />
+                    <polygon points="545.6,-15.0 594.2,32.9 551.1,55.9" fill="#64748B" fill-opacity="0.032" />
+                    <polygon points="646.3,-15.0 723.7,-15.0 683.6,40.6" fill="#9E1B32" fill-opacity="0.054" />
+                    <polygon points="723.7,-15.0 709.6,30.4 683.6,40.6" fill="#9E1B32" fill-opacity="0.065" />
+                    <polygon points="790.0,-15.0 790.0,62.3 709.6,30.4" fill="#64748B" fill-opacity="0.049" />
+                    <polygon points="265.7,34.7 343.8,112.2 287.6,130.1" fill="#64748B" fill-opacity="0.065" />
+                    <polygon points="400.0,51.3 426.1,115.0 343.8,112.2" fill="#64748B" fill-opacity="0.052" />
+                    <polygon points="488.3,26.5 490.5,113.3 426.1,115.0" fill="#64748B" fill-opacity="0.042" />
+                    <polygon points="594.2,32.9 683.6,40.6 646.0,98.6" fill="#64748B" fill-opacity="0.039" />
+                    <polygon points="594.2,32.9 646.0,98.6 589.3,101.0" fill="#64748B" fill-opacity="0.054" />
+                    <polygon points="683.6,40.6 709.6,30.4 646.0,98.6" fill="#64748B" fill-opacity="0.039" />
+                    <polygon points="709.6,30.4 709.9,100.6 646.0,98.6" fill="#9E1B32" fill-opacity="0.06" />
+                    <polygon points="709.6,30.4 790.0,62.3 709.9,100.6" fill="#64748B" fill-opacity="0.066" />
+                    <polygon points="287.6,130.1 343.8,112.2 355.3,177.1" fill="#9E1B32" fill-opacity="0.045" />
+                    <polygon points="343.8,112.2 426.1,115.0 355.3,177.1" fill="#64748B" fill-opacity="0.035" />
+                    <polygon points="546.8,90.7 589.3,101.0 603.4,180.3" fill="#64748B" fill-opacity="0.034" />
+                    <polygon points="709.9,100.6 790.0,164.7 715.4,152.6" fill="#64748B" fill-opacity="0.046" />
+                    <polygon points="276.0,191.1 355.3,177.1 273.6,235.0" fill="#64748B" fill-opacity="0.064" />
+                    <polygon points="355.3,177.1 368.0,235.0 273.6,235.0" fill="#64748B" fill-opacity="0.038" />
+                    <polygon points="397.9,182.2 460.6,167.4 428.1,235.0" fill="#64748B" fill-opacity="0.04" />
+                    <polygon points="603.4,180.3 596.5,235.0 544.7,235.0" fill="#9E1B32" fill-opacity="0.075" />
+                    <polygon points="715.4,152.6 790.0,164.7 725.2,235.0" fill="#64748B" fill-opacity="0.049" />
+                    <polygon points="790.0,164.7 790.0,235.0 725.2,235.0" fill="#64748B" fill-opacity="0.046" />
+                    <g stroke="#64748B" stroke-width="0.9">
+                        <line x1="210.9" y1="47.7" x2="236.2" y2="119.8" stroke-opacity="0.07" />
+                        <line x1="210.9" y1="47.7" x2="265.7" y2="34.7" stroke-opacity="0.07" />
+                        <line x1="265.7" y1="34.7" x2="343.8" y2="112.2" stroke-opacity="0.09" />
+                        <line x1="265.7" y1="34.7" x2="355.4" y2="49.4" stroke-opacity="0.09" />
+                        <line x1="339.4" y1="-15.0" x2="355.4" y2="49.4" stroke-opacity="0.09" />
+                        <line x1="343.8" y1="112.2" x2="400.0" y2="51.3" stroke-opacity="0.11" />
+                        <line x1="343.8" y1="112.2" x2="426.1" y2="115.0" stroke-opacity="0.12" />
+                        <line x1="355.3" y1="177.1" x2="426.1" y2="115.0" stroke-opacity="0.12" />
+                        <line x1="397.9" y1="182.2" x2="460.6" y2="167.4" stroke-opacity="0.14" />
+                        <line x1="400.0" y1="51.3" x2="488.3" y2="26.5" stroke-opacity="0.15" />
+                        <line x1="426.1" y1="115.0" x2="490.5" y2="113.3" stroke-opacity="0.16" />
+                        <line x1="460.6" y1="167.4" x2="546.8" y2="90.7" stroke-opacity="0.18" />
+                        <line x1="488.3" y1="26.5" x2="546.8" y2="90.7" stroke-opacity="0.19" />
+                        <line x1="488.3" y1="26.5" x2="551.1" y2="55.9" stroke-opacity="0.19" />
+                        <line x1="546.8" y1="90.7" x2="589.3" y2="101.0" stroke-opacity="0.21" />
+                        <line x1="546.8" y1="90.7" x2="603.4" y2="180.3" stroke-opacity="0.21" />
+                        <line x1="589.3" y1="101.0" x2="646.0" y2="98.6" stroke-opacity="0.24" />
+                        <line x1="594.2" y1="32.9" x2="683.6" y2="40.6" stroke-opacity="0.25" />
+                        <line x1="603.4" y1="180.3" x2="678.7" y2="184.2" stroke-opacity="0.25" />
+                        <line x1="646.0" y1="98.6" x2="709.6" y2="30.4" stroke-opacity="0.27" />
+                        <line x1="646.0" y1="98.6" x2="709.9" y2="100.6" stroke-opacity="0.27" />
+                        <line x1="646.0" y1="98.6" x2="715.4" y2="152.6" stroke-opacity="0.27" />
+                        <line x1="678.7" y1="184.2" x2="715.4" y2="152.6" stroke-opacity="0.28" />
+                        <line x1="709.6" y1="30.4" x2="790.0" y2="62.3" stroke-opacity="0.3" />
+                        <line x1="709.9" y1="100.6" x2="790.0" y2="115.8" stroke-opacity="0.3" />
+                        <line x1="715.4" y1="152.6" x2="790.0" y2="164.7" stroke-opacity="0.3" />
+                    </g>
+                    <circle cx="265.7" cy="34.7" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="400.0" cy="51.3" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="551.1" cy="55.9" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="546.8" cy="90.7" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="709.9" cy="100.6" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="397.9" cy="182.2" r="2.6" fill="#9E1B32" fill-opacity="0.55" />
+                    <circle cx="559.0" cy="178.4" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                    <circle cx="678.7" cy="184.2" r="2.2" fill="#FFFFFF" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" />
+                </g>
+            </svg>
+        </div>
+
+        <!-- Terminal Theme: ASCII Schematic -->
+        <pre class="term-only term-ascii" aria-hidden="true">+---------------------------------------+
+|  [1 0 1 1]   CFD // FEA    (x)->[NN]  |
+|  [0 1 0 1]   ~~~~~~~~~~~    \  /  |   |
+|  [1 1 0 0]   ---( o )---     \/   O   |
+|  [0 0 1 1]   ~~~~~~~~~~~    /  \  |   |
++---------------------------------------+</pre>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
             <p class="font-mono text-xs sm:text-sm text-coe-slate mb-2">
-                ENR 145 &middot; Spring 2027 (Jan 13 – May 6) &middot; Peterson 115
+                <span class="term-only text-coe-crimson font-bold">guest@coe-edu:~/ENR145$ </span>ENR 145 &middot; Spring 2027 (Jan 13 – May 6) &middot; Peterson 115
             </p>
             <h1 class="text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-coe-ink tracking-tight leading-tight max-w-3xl">
-                Computational Methods for Physicists &amp; Engineers
+                Computational Methods for Physicists &amp; Engineers<span class="cursor-block" aria-hidden="true"></span>
             </h1>
 
             <!-- Primary Actions -->
@@ -594,7 +4776,7 @@
                     </div>
                 </details>
 
-                <!-- CHAPTER 6 -->
+                <!-- CHAPTER 6 (Fixed Alignment: Single section-body wrapper) -->
                 <details id="chapter-6" class="syllabus-section module-accordion" open>
                     <summary>
                         <div class="flex items-baseline gap-2.5 min-w-0">
@@ -604,14 +4786,13 @@
                         <span class="font-mono text-xs text-coe-muted flex-shrink-0">...</span>
                     </summary>
                     
-                     <div class="section-body week-stack">
+                    <div class="section-body week-stack">
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 01</span>
                             <div class="flex-1 min-w-0">
                                 <h3 class="text-[15px] font-semibold text-coe-ink">GitHub Pages</h3>
                                 <p class="text-sm text-coe-slate mt-1">GitHub 101 and build your own site.</p>
                                 <div class="res-list">
-                                    <span class="sep">&middot;</span>
                                     <a href="slides/ENR145_GitHubv2.pdf" target="_blank">GitHub Page Slides</a>
                                     <span class="sep">&middot;</span>
                                     <a href="slides/GitHub_101.pdf" target="_blank">GitHub 101</a>
@@ -621,7 +4802,6 @@
                             </div>
                         </div>
                                             
-                    
                         <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 02</span>
                             <div class="flex-1 min-w-0">
@@ -635,7 +4815,7 @@
                             </div>
                         </div>
 
-                          <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
+                        <div class="week-item flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5">
                             <span class="font-mono text-xs text-coe-muted sm:w-16 flex-shrink-0">Toolbox 03</span>
                             <div class="flex-1 min-w-0">
                                 <h3 class="text-[15px] font-semibold text-coe-ink">ML Foundationss</h3>
@@ -871,9 +5051,30 @@
         </div>
     </footer>
 
-    <!-- Expand/Collapse all chapters & auto-open on quick-jump -->
+    <!-- Expand/Collapse all chapters, auto-open on quick-jump, & Dual-Theme Switcher -->
     <script>
         (function () {
+            const root = document.documentElement;
+            const themeBtn = document.getElementById('theme-toggle-btn');
+            const themeLabel = document.getElementById('theme-label');
+            const themeIcon = document.getElementById('theme-icon');
+
+            function syncThemeButton() {
+                const isTerminal = root.getAttribute('data-theme') === 'terminal';
+                if (themeLabel) themeLabel.textContent = isTerminal ? 'Light' : 'Terminal';
+                if (themeIcon) themeIcon.textContent = isTerminal ? '☀' : '>_';
+            }
+
+            if (themeBtn) {
+                themeBtn.addEventListener('click', function () {
+                    const next = root.getAttribute('data-theme') === 'terminal' ? 'academic' : 'terminal';
+                    root.setAttribute('data-theme', next);
+                    try { localStorage.setItem('enr145_theme', next); } catch (e) {}
+                    syncThemeButton();
+                });
+                syncThemeButton();
+            }
+
             const toggleBtn = document.getElementById('toggle-modules-btn');
             const modules = Array.from(document.querySelectorAll('.module-accordion'));
 
@@ -907,3 +5108,5 @@
 </body>
 
 </html>
+index.html
+Displaying index.html.
