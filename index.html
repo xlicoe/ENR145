@@ -41,8 +41,8 @@
                             ink: '#111315',
                             slate: '#374151',
                             muted: '#6B7280',
-                            line: '#E5E7EB',
-                            paper: '#FAFAFA',
+                            line: '#CBD5E1',
+                            paper: '#EEF1F5',
                         }
                     }
                 }
@@ -54,14 +54,21 @@
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 1.5rem;
+            background-color: #EEF1F5
         }
 
         body {
-            background-color: #FAFAFA;
+            background-color: #EEF1F5 !important;
             color: #111315;
             -webkit-font-smoothing: antialiased;
         }
-
+        /* Distinct card containers with crisp border, left accent rule, and subtle elevation */
+        .content-box {
+            background-color: #FFFFFF;
+            border: 1px solid #CBD5E1;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+        }
         /* Editorial accordion section without heavy drop shadows or colored fills */
         .syllabus-section {
             background: #FFFFFF;
@@ -287,10 +294,16 @@
             <!-- Left Column: Syllabus Overview, Schedule & Policies (8 Cols) -->
             <div class="md:col-span-8 min-w-0 space-y-6">
 
-                <!-- Concise Course Overview -->
-                <section aria-labelledby="overview-heading" class="bg-white border border-coe-line rounded-md p-5 sm:p-6">
-                    <h2 id="overview-heading" class="text-base font-semibold text-coe-ink mb-2.5">Course Overview</h2>
-                    <div class="space-y-3 text-[15px] text-coe-slate leading-relaxed">
+                <!-- Concise Course Overview (Collapsible) -->
+                <details id="overview" class="syllabus-section" open>
+                    <summary>
+                        <div class="flex items-baseline gap-2.5 min-w-0">
+                            <span class="caret" aria-hidden="true">▸</span>
+                            <span class="font-semibold text-base text-coe-ink">Course Overview</span>
+                        </div>
+                        <span class="font-mono text-xs text-coe-muted hidden sm:inline">Description</span>
+                    </summary>
+                    <div class="section-body space-y-3 text-[15px] text-coe-slate leading-relaxed">
                         <p>
                             Modern physicists and engineers rely on computation to model, test, and interpret complex physical systems. ENR 145 emphasizes engineering application, mathematical intuition, and problem-solving using practical tools—from spreadsheets and vectorized Python/NumPy to finite element simulation (COMSOL) and introductory machine learning workflows.
                         </p>
@@ -298,7 +311,7 @@
                             Throughout the term, you will also tryout practical digital workflows—including Google Colab notebooks, a personal GitHub Pages site, clear technical slide decks, and a scaffolded multiphysics simulation project.
                         </p>
                     </div>
-                </section>
+                </details>
 
                 <!-- Schedule Header & Collapse Toggle -->
                 <div class="flex items-center justify-between pt-2">
